@@ -1,0 +1,8 @@
+locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('[data-nav=settings]')
+
+    at E:\ai get client\work\ui_v14.cjs:30:47 {
+  log: [ "  - waiting for locator('[data-nav=settings]')" ],
+  name: 'TimeoutError'
+}

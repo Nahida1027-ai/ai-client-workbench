@@ -1,0 +1,36 @@
+         193892 function calls (186539 primitive calls) in 5.539 seconds
+
+   Ordered by: cumulative time
+   List reduced from 249 to 28 due to restriction <28>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    5.539    5.539 server.py:433(worker_cycle)
+        1    0.000    0.000    5.529    5.529 server.py:439(_worker_cycle)
+        1    0.000    0.000    3.297    3.297 imports.py:178(process)
+        1    0.007    0.007    3.295    3.295 imports.py:184(_process)
+     5546    3.287    0.001    3.287    0.001 {method 'execute' of 'sqlite3.Connection' objects}
+        1    0.000    0.000    2.137    2.137 events.py:140(process)
+       20    0.002    0.000    2.123    0.106 events.py:143(run)
+3102/2772    0.004    0.000    1.055    0.000 {built-in method builtins.next}
+      850    0.003    0.000    1.047    0.001 store.py:97(connect)
+      100    0.001    0.000    0.978    0.010 service.py:286(save)
+      100    0.008    0.000    0.974    0.010 service.py:291(_save)
+       20    0.002    0.000    0.949    0.047 service.py:408(analyze)
+      764    0.812    0.001    0.948    0.001 security.py:34(_crypt)
+1450/1285    0.003    0.000    0.723    0.001 contextlib.py:141(__exit__)
+      425    0.643    0.002    0.643    0.002 {method 'commit' of 'sqlite3.Connection' objects}
+      361    0.001    0.000    0.528    0.001 security.py:56(protect)
+      120    0.005    0.000    0.504    0.004 store.py:165(put)
+  320/300    0.002    0.000    0.459    0.002 store.py:140(get)
+      400    0.004    0.000    0.435    0.001 store.py:134(_decode)
+      403    0.001    0.000    0.422    0.001 security.py:60(unprotect)
+  140/120    0.004    0.000    0.398    0.003 store.py:202(log)
+       20    0.000    0.000    0.351    0.018 events.py:186(_finish)
+1450/1285    0.002    0.000    0.336    0.000 contextlib.py:132(__enter__)
+      425    0.307    0.001    0.320    0.001 {built-in method _sqlite3.connect}
+      563    0.009    0.000    0.278    0.000 system_tasks.py:69(validate)
+      120    0.001    0.000    0.275    0.002 store.py:218(event)
+      120    0.001    0.000    0.269    0.002 service.py:211(check_account)
+       20    0.000    0.000    0.252    0.013 service.py:221(get)
+
+

@@ -1,0 +1,7 @@
+Exception: E:\ai get client\work\run-v16-gates.ps1:19
+Line |
+  19 |  … EXITCODE -ne 0) { throw "$Name failed with exit code $LASTEXITCODE" }
+     |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | ui-release failed with exit code 1
+
+

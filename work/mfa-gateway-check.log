@@ -1,0 +1,20 @@
+test_code_single_use_concurrent_verification_and_clock_rollback (tests.test_mfa.MFALifecycleTests.test_code_single_use_concurrent_verification_and_clock_rollback) ... ok
+test_enrollment_is_confirmed_and_secret_protected_and_codes_only_hashes (tests.test_mfa.MFALifecycleTests.test_enrollment_is_confirmed_and_secret_protected_and_codes_only_hashes) ... ok
+test_owner_reset_changes_both_member_credentials_and_cannot_reset_owner (tests.test_mfa.MFALifecycleTests.test_owner_reset_changes_both_member_credentials_and_cannot_reset_owner) ... ok
+test_pending_binding_expires_and_wrong_session_epoch_cannot_replace (tests.test_mfa.MFALifecycleTests.test_pending_binding_expires_and_wrong_session_epoch_cannot_replace) ... ok
+test_published_rfc_6238_sha1_vectors_and_drift_window (tests.test_mfa.MFALifecycleTests.test_published_rfc_6238_sha1_vectors_and_drift_window) ... ok
+test_rate_limit_survives_restart_and_invalid_input_is_counted (tests.test_mfa.MFALifecycleTests.test_rate_limit_survives_restart_and_invalid_input_is_counted) ... ok
+test_recovery_code_is_single_use_and_requires_rebinding_after_restart (tests.test_mfa.MFALifecycleTests.test_recovery_code_is_single_use_and_requires_rebinding_after_restart) ... ok
+test_regenerated_codes_invalidate_previous_codes_and_sessions (tests.test_mfa.MFALifecycleTests.test_regenerated_codes_invalidate_previous_codes_and_sessions) ... ok
+test_restore_keeps_current_factor_used_steps_codes_and_throttle (tests.test_mfa.MFALifecycleTests.test_restore_keeps_current_factor_used_steps_codes_and_throttle) ... ok
+test_expired_partial_idle_absolute_and_ack_does_not_refresh_factor_age (tests.test_mfa_http.MFAGatewayTests.test_expired_partial_idle_absolute_and_ack_does_not_refresh_factor_age) ... ok
+test_management_requires_new_totp_even_when_recent_and_cannot_reset_owner (tests.test_mfa_http.MFAGatewayTests.test_management_requires_new_totp_even_when_recent_and_cannot_reset_owner) ... ok
+test_password_only_and_codes_ack_sessions_cannot_access_business_or_spoof_phase (tests.test_mfa_http.MFAGatewayTests.test_password_only_and_codes_ack_sessions_cannot_access_business_or_spoof_phase) ... ok
+test_recovery_login_never_grants_business_before_new_factor_and_old_sessions_fail (tests.test_mfa_http.MFAGatewayTests.test_recovery_login_never_grants_business_before_new_factor_and_old_sessions_fail) ... ok
+test_sensitive_operation_checks_password_and_recent_factor_before_effect (tests.test_mfa_http.MFAGatewayTests.test_sensitive_operation_checks_password_and_recent_factor_before_effect) ... ok
+test_totp_login_rotates_csrf_and_rejects_replayed_code (tests.test_mfa_http.MFAGatewayTests.test_totp_login_rotates_csrf_and_rejects_replayed_code) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 11.393s
+
+OK

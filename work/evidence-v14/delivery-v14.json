@@ -1,0 +1,17 @@
+{
+  "version": "0.14.0",
+  "verified_at": "2026-11-05T14:26:14",
+  "source_sha256": "716abaa671d44a9e244b81ac55f9685db5ad697801b085a3efd9a109a0f8f9bc",
+  "exe_sha256": "02595340328670A9A41B471191FFF3CDD558BD261C965C7B41828090FE2BBE86",
+  "exe_bytes": 15312920,
+  "source_zip_sha256": "5d194a7b15319becb0d4c2759e175ccf31b3bc9ee115490a4e697a719f0a0f42",
+  "tests": 228,
+  "ui_suites": 13,
+  "capacity_passed": true,
+  "windows_exe_backup_passed_and_task_removed": true,
+  "dependency_packages": 32,
+  "dependency_unknown": 0,
+  "dependency_active_advisories": 0,
+  "helper_stopped": true,
+  "full_prd_complete": false
+}

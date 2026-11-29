@@ -1,0 +1,11 @@
+{"stage": "import", "status": "running"}
+{"name": "import", "passed": true, "reused": false, "seconds": 35.891}
+{"stage": "baseline", "status": "running"}
+{"name": "baseline", "passed": true, "reused": false, "seconds": 5.812}
+{"stage": "search", "status": "running"}
+{"name": "search", "passed": true, "reused": false, "seconds": 5.266}
+{"stage": "export", "status": "running"}
+{"name": "export", "passed": true, "reused": false, "seconds": 90.953}
+{"stage": "recovery", "status": "running"}
+{"name": "recovery", "passed": true, "reused": false, "seconds": 296.813}
+{"name": "recovery_counts", "passed": true, "reused": true, "seconds": 0.016}

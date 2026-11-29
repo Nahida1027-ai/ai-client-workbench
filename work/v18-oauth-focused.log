@@ -1,0 +1,14 @@
+test_audit_failure_rolls_back_account_and_credentials (tests.test_douyin_oauth.DouyinOAuthTests.test_audit_failure_rolls_back_account_and_credentials) ... ok
+test_exchange_is_single_use_and_saves_only_requested_scopes_and_credentials (tests.test_douyin_oauth.DouyinOAuthTests.test_exchange_is_single_use_and_saves_only_requested_scopes_and_credentials) ... ok
+test_inflight_refresh_does_not_resurrect_a_disconnected_account (tests.test_douyin_oauth.DouyinOAuthTests.test_inflight_refresh_does_not_resurrect_a_disconnected_account) ... ok
+test_invalid_provider_identity_and_expired_legacy_grant_fail_without_writing (tests.test_douyin_oauth.DouyinOAuthTests.test_invalid_provider_identity_and_expired_legacy_grant_fail_without_writing) ... ok
+test_newer_authorization_request_survives_late_previous_exchange (tests.test_douyin_oauth.DouyinOAuthTests.test_newer_authorization_request_survives_late_previous_exchange) ... ok
+test_refresh_uses_form_and_never_extends_the_renewal_deadline_or_scopes (tests.test_douyin_oauth.DouyinOAuthTests.test_refresh_uses_form_and_never_extends_the_renewal_deadline_or_scopes) ... ok
+test_oauth_state_and_redirect_are_validated (tests.test_workflows.WorkflowTests.test_oauth_state_and_redirect_are_validated) ... ok
+test_openapi_validates_and_covers_every_implemented_literal_route (tests.test_contract.ContractTests.test_openapi_validates_and_covers_every_implemented_literal_route) ... ok
+test_writable_record_shapes_reject_missing_required_and_nonfinite_amount (tests.test_contract.ContractTests.test_writable_record_shapes_reject_missing_required_and_nonfinite_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.575s
+
+OK

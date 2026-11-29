@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-29",
+  "source_version": "0.18.0-dev",
+  "source_sha256": "3cf00a43a35e070425ccc1b39678f9fe1c33d264f57e616cf01d7efedc0ca8ad",
+  "latest_verified_exe": "0.17.0",
+  "api_paths_dev": 81,
+  "schema_dev": 15,
+  "history_rounds": 50,
+  "published_files": 642
+}

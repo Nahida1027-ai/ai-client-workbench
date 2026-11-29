@@ -1,0 +1,3 @@
+{"script":"ui_smoke.cjs","status":0,"output":"{\"errors\":[],\"workflow\":\"account → source → score → review → CRM; publish → retrieve → draft → blocked send\",\"screenshots\":3}","error":""}
+{"script":"ui_advanced.cjs","status":0,"output":"{\"errors\":[],\"workflows\":[\"knowledge file import → publish → versions → hybrid search\",\"customer association → undo\",\"permission evidence → pending → revoke\",\"durable blocked delivery queue\"]}","error":""}
+{"script":"ui_v03.cjs","status":1,"output":"","error":"page.evaluate: Error: 正在恢复数据，请稍后重新登录\n    at api (http://127.0.0.1:14062/app.js:11:287)\n    at async <anonymous>:337:30\n    at E:\\ai get client\\work\\ui_v03.cjs:42:20 {\n  log: []\n}"}

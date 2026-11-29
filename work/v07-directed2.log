@@ -1,0 +1,44 @@
+test_account_acl_on_reads_writes_actions (tests.test_workflows.WorkflowTests.test_account_acl_on_reads_writes_actions) ... ok
+test_csv_validation_preview_import_dedup (tests.test_workflows.WorkflowTests.test_csv_validation_preview_import_dedup) ... ok
+test_delete_source_cascades_and_backup_integrity (tests.test_workflows.WorkflowTests.test_delete_source_cascades_and_backup_integrity) ... ok
+test_dpapi_and_password (tests.test_workflows.WorkflowTests.test_dpapi_and_password) ... ok
+test_encrypted_payload_at_rest (tests.test_workflows.WorkflowTests.test_encrypted_payload_at_rest) ... ok
+test_evidence_from_model_must_exist (tests.test_workflows.WorkflowTests.test_evidence_from_model_must_exist) ... ok
+test_expired_knowledge_not_publishable (tests.test_workflows.WorkflowTests.test_expired_knowledge_not_publishable) ... ok
+test_high_score_does_not_grant_contact (tests.test_workflows.WorkflowTests.test_high_score_does_not_grant_contact) ... ok
+test_knowledge_publish_and_isolation (tests.test_workflows.WorkflowTests.test_knowledge_publish_and_isolation) ... ok
+test_negation_unknown_time_and_noise (tests.test_workflows.WorkflowTests.test_negation_unknown_time_and_noise) ... ok
+test_oauth_state_and_redirect_are_validated (tests.test_workflows.WorkflowTests.test_oauth_state_and_redirect_are_validated) ... ok
+test_optimistic_concurrency (tests.test_workflows.WorkflowTests.test_optimistic_concurrency) ... ok
+test_readonly_and_special_roles (tests.test_workflows.WorkflowTests.test_readonly_and_special_roles) ... ok
+test_reanalysis_preserves_review_and_crm (tests.test_workflows.WorkflowTests.test_reanalysis_preserves_review_and_crm) ... ok
+test_retention_preserves_confirmed_but_removes_expired_unreviewed (tests.test_workflows.WorkflowTests.test_retention_preserves_confirmed_but_removes_expired_unreviewed) ... ok
+test_rules_idempotent_internal_only (tests.test_workflows.WorkflowTests.test_rules_idempotent_internal_only) ... ok
+test_settings_cannot_enable_unimplemented_sender (tests.test_workflows.WorkflowTests.test_settings_cannot_enable_unimplemented_sender) ... ok
+test_source_dedup_and_one_lead (tests.test_workflows.WorkflowTests.test_source_dedup_and_one_lead) ... ok
+test_takeover_invalidates_old_draft_and_suppression (tests.test_workflows.WorkflowTests.test_takeover_invalidates_old_draft_and_suppression) ... ok
+test_ai_silence_is_unknown_and_latest_manual_evaluation_is_explicit (tests.test_imports_analytics.ImportAnalyticsTests.test_ai_silence_is_unknown_and_latest_manual_evaluation_is_explicit) ... ok
+test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released (tests.test_imports_analytics.ImportAnalyticsTests.test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released) ... ok
+test_cohorts_mature_and_editing_crm_keeps_original_attribution (tests.test_imports_analytics.ImportAnalyticsTests.test_cohorts_mature_and_editing_crm_keeps_original_attribution) ... ok
+test_csv_rejects_duplicate_headers_overflow_and_cross_account_mapping (tests.test_imports_analytics.ImportAnalyticsTests.test_csv_rejects_duplicate_headers_overflow_and_cross_account_mapping) ... ok
+test_expired_staging_is_removed (tests.test_imports_analytics.ImportAnalyticsTests.test_expired_staging_is_removed) ... ok
+test_interrupted_row_rolls_back_source_audit_index_and_checkpoint (tests.test_imports_analytics.ImportAnalyticsTests.test_interrupted_row_rolls_back_source_audit_index_and_checkpoint) ... ok
+test_mapping_background_progress_and_duplicate_summary (tests.test_imports_analytics.ImportAnalyticsTests.test_mapping_background_progress_and_duplicate_summary) ... ok
+test_missing_metrics_are_unknown_and_system_ack_is_not_first_response (tests.test_imports_analytics.ImportAnalyticsTests.test_missing_metrics_are_unknown_and_system_ack_is_not_first_response) ... ok
+test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it (tests.test_imports_analytics.ImportAnalyticsTests.test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it) ... ok
+test_record_type_confusion_cannot_overwrite_source_as_customer (tests.test_imports_analytics.ImportAnalyticsTests.test_record_type_confusion_cannot_overwrite_source_as_customer) ... ok
+test_replays_previously_committed_row_from_older_importer_without_double_count (tests.test_imports_analytics.ImportAnalyticsTests.test_replays_previously_committed_row_from_older_importer_without_double_count) ... ok
+test_revoked_import_owner_pauses_and_new_authorized_owner_resumes (tests.test_imports_analytics.ImportAnalyticsTests.test_revoked_import_owner_pauses_and_new_authorized_owner_resumes) ... ok
+test_changing_mode_cancels_pending_automatic_jobs (tests.test_autocare.AutoCareTests.test_changing_mode_cancels_pending_automatic_jobs) ... ok
+test_deleting_faq_also_removes_derived_shadow_records_and_drafts (tests.test_autocare.AutoCareTests.test_deleting_faq_also_removes_derived_shadow_records_and_drafts) ... ok
+test_each_evaluation_is_idempotent (tests.test_autocare.AutoCareTests.test_each_evaluation_is_idempotent) ... ok
+test_explicit_refusal_creates_suppression (tests.test_autocare.AutoCareTests.test_explicit_refusal_creates_suppression) ... ok
+test_manual_shadow_samples_do_not_enable_automatic_mode (tests.test_autocare.AutoCareTests.test_manual_shadow_samples_do_not_enable_automatic_mode) ... ok
+test_qualified_automatic_reply_still_uses_permission_and_delivery_gateway (tests.test_autocare.AutoCareTests.test_qualified_automatic_reply_still_uses_permission_and_delivery_gateway) ... ok
+test_serious_review_disables_automatic_mode (tests.test_autocare.AutoCareTests.test_serious_review_disables_automatic_mode) ... ok
+test_unknown_question_and_risky_request_transfer_to_human (tests.test_autocare.AutoCareTests.test_unknown_question_and_risky_request_transfer_to_human) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 38.206s
+
+OK

@@ -1,0 +1,42 @@
+test_audit_failure_rolls_back_progress_and_restore_rechecks_time (tests.test_freshness.DailyFreshnessTests.test_audit_failure_rolls_back_progress_and_restore_rechecks_time) ... ok
+test_progress_survives_restart_and_respects_task_grant_and_source_versions (tests.test_freshness.DailyFreshnessTests.test_progress_survives_restart_and_respects_task_grant_and_source_versions) ... ERROR
+test_time_update_preserves_evidence_model_rule_and_crm (tests.test_freshness.DailyFreshnessTests.test_time_update_preserves_evidence_model_rule_and_crm) ... ok
+test_domain_examples_separate_inquiry_social_support_peer_and_refusal (tests.test_scoring_rules.ScoringRuleTests.test_domain_examples_separate_inquiry_social_support_peer_and_refusal) ... ok
+test_fixed_refusal_and_exclusions_cannot_be_promoted_by_price (tests.test_scoring_rules.ScoringRuleTests.test_fixed_refusal_and_exclusions_cannot_be_promoted_by_price) ... ok
+test_grade_needs_commercial_evidence_and_is_independent_of_contact (tests.test_scoring_rules.ScoringRuleTests.test_grade_needs_commercial_evidence_and_is_independent_of_contact) ... ok
+test_terms_are_literal_and_normalized_without_aliasing (tests.test_scoring_rules.ScoringRuleTests.test_terms_are_literal_and_normalized_without_aliasing) ... ok
+test_time_boundaries_missing_future_and_noninbound_behavior (tests.test_scoring_rules.ScoringRuleTests.test_time_boundaries_missing_future_and_noninbound_behavior) ... ok
+test_unicode_matching_has_exact_original_character_spans (tests.test_scoring_rules.ScoringRuleTests.test_unicode_matching_has_exact_original_character_spans) ... ok
+test_validation_rejects_unknown_fields_types_controls_and_oversize (tests.test_scoring_rules.ScoringRuleTests.test_validation_rejects_unknown_fields_types_controls_and_oversize) ... ok
+test_draft_does_not_activate_publish_is_immutable_and_restore_is_draft (tests.test_scoring.ScoringTests.test_draft_does_not_activate_publish_is_immutable_and_restore_is_draft) ... ok
+test_historical_revision_integrity_and_paging_validation (tests.test_scoring.ScoringTests.test_historical_revision_integrity_and_paging_validation) ... ok
+test_inflight_policy_source_and_role_changes_discard_remote_result (tests.test_scoring.ScoringTests.test_inflight_policy_source_and_role_changes_discard_remote_result) ... ok
+test_mutations_recheck_password_version_scope_and_publish_reason (tests.test_scoring.ScoringTests.test_mutations_recheck_password_version_scope_and_publish_reason) ... ok
+test_new_scoring_keeps_review_crm_and_full_history_beyond_inline_limit (tests.test_scoring.ScoringTests.test_new_scoring_keeps_review_crm_and_full_history_beyond_inline_limit) ... ok
+test_preview_masks_contact_and_cannot_create_records_or_permissions (tests.test_scoring.ScoringTests.test_preview_masks_contact_and_cannot_create_records_or_permissions) ... ok
+test_remote_history_uses_actual_model_identity_and_original_policy_snapshot (tests.test_scoring.ScoringTests.test_remote_history_uses_actual_model_identity_and_original_policy_snapshot) ... ok
+test_restore_preserves_current_policy_and_draft_and_deletion_ledger (tests.test_scoring.ScoringTests.test_restore_preserves_current_policy_and_draft_and_deletion_ledger) ... ok
+test_restore_rejects_corrupt_historical_rules_and_cross_account_evaluations (tests.test_scoring.ScoringTests.test_restore_rejects_corrupt_historical_rules_and_cross_account_evaluations) ... ok
+test_restore_schema12_backup_keeps_current_rules_without_inventing_history (tests.test_scoring.ScoringTests.test_restore_schema12_backup_keeps_current_rules_without_inventing_history) ... ok
+test_roles_and_fresh_member_revocation_apply_to_all_scoring_reads (tests.test_scoring.ScoringTests.test_roles_and_fresh_member_revocation_apply_to_all_scoring_reads) ... ok
+test_schema12_upgrade_is_idempotent_and_preserves_records (tests.test_scoring.ScoringTests.test_schema12_upgrade_is_idempotent_and_preserves_records) ... ok
+test_scoring_and_publish_roll_back_with_audit_failure (tests.test_scoring.ScoringTests.test_scoring_and_publish_roll_back_with_audit_failure) ... ok
+test_sensitive_policy_and_evaluations_are_encrypted_at_rest (tests.test_scoring.ScoringTests.test_sensitive_policy_and_evaluations_are_encrypted_at_rest) ... ok
+
+======================================================================
+ERROR: test_progress_survives_restart_and_respects_task_grant_and_source_versions (tests.test_freshness.DailyFreshnessTests.test_progress_survives_restart_and_respects_task_grant_and_source_versions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\work\v17-dev\tests\test_freshness.py", line 66, in test_progress_survives_restart_and_respects_task_grant_and_source_versions
+    self.svc.save(self.owner, 'source', dict(source, content_text='已修订正文'), source['id'], source['version'])
+  File "E:\ai get client\work\v17-dev\app\service.py", line 291, in save
+    return self._save(user,kind,data,record_id,version,provenance,db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\work\v17-dev\app\service.py", line 342, in _save
+    raise ValueError('原始来源不可改写，请录入更正后的新证据')
+ValueError: 原始来源不可改写，请录入更正后的新证据
+
+----------------------------------------------------------------------
+Ran 24 tests in 21.589s
+
+FAILED (errors=1)

@@ -1,0 +1,9 @@
+{
+  "version": "0.14.0",
+  "source_sha256": "716abaa671d44a9e244b81ac55f9685db5ad697801b085a3efd9a109a0f8f9bc",
+  "rows": 100000,
+  "unique_ids": 100000,
+  "seconds": 83.616,
+  "stream_completed": true,
+  "scope": "真实本机HTTP分块CSV逐行解析；100000条合成线索，无一万条截断；不产生真实客户或平台调用"
+}

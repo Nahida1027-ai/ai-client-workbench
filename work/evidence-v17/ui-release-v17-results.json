@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "exe_sha256": "678B0A2D6339532A0BA8DF4A601821C7A761984C808F7B866416D25B320F86AD",
+  "date": "2026-11-11T14:21:57.653Z",
+  "results": [
+    {
+      "script": "ui_v09.cjs",
+      "passed": true,
+      "output": "{\"mfa\":\"first enrollment, local QR, business denied before confirmation, recovery codes acknowledgement\",\"sensitive\":\"nested password check, wrong password rejected\",\"recovery\":\"single-use recovery enters enrollment, old full session invalid\",\"management\":\"fresh TOTP for code regeneration and factor replacement\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v10.cjs",
+      "passed": true,
+      "output": "{\"assignment\":\"owner assigns, operator transfers through real UI and password confirmation\",\"care\":\"only own assigned conversations; old root and draft rejected; old approval rejected\",\"history\":\"current assignee sees transitions and operator reason\",\"revocation\":\"disabled member loses session; reactivation does not restore old assignment\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v11.cjs",
+      "passed": true,
+      "output": "Cross-page selection ready\nAssignment and 34-row tag batch ready\n{\"selection\":\"34 rows across pages; changes of search and page clear selection\",\"assign\":\"wrong password rejected, current member saved\",\"tags\":\"NFKC and batch add\",\"retry\":\"committed response lost; identical retry single effect\",\"conflict\":\"one stale row rejects all\",\"review\":\"bulk confirmation with readable history\",\"roles\":\"care has no bulk entry and endpoint denies\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v13.cjs",
+      "passed": true,
+      "output": "{\"confirmation\":\"explicit text and wrong password rejected\",\"progress\":\"real authenticated NDJSON includes validation, deletion replay and installation\",\"completion\":\"full stream result, sessions invalidated and real MFA login\",\"records\":\"archived customer preserved; post-backup record removed; account unauthorised\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v14.cjs",
+      "passed": true,
+      "output": "{\"plan\":\"wrong password rejected; owner enabled runtime schedule and retention; disabled after verification\",\"scheduled\":\"independent runtime scheduler created verified backup\",\"manual\":\"password-protected immediate backup and persisted success history\",\"roles\":\"reader cannot read plan or see owner controls\",\"windows\":\"no scheduled task installed by UI test\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v15.cjs",
+      "passed": true,
+      "output": "{\"upload\":\"new file clears stale preview; blank PDF rejected; retry clears error; in-flight form changes discard old response; draft persisted\",\"formats\":[\"txt\",\"md\",\"docx\",\"pdf\"],\"large_roundtrip_characters\":179999,\"concurrent\":\"two frozen workers returned complete text; authenticated API remains available\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v16.cjs",
+      "passed": true,
+      "output": "{\"policy\":\"draft -> publish -> immutable v2 -> v1 restored only to draft; stale write rejected\",\"preview\":\"masked output; input changes clear result; delayed response cannot cross accounts\",\"history\":\"12 persisted evaluations paginated through the real UI\",\"operator\":\"one authorized account; read-only config and working preview\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v17.cjs",
+      "passed": true,
+      "output": "{\"queuedOnPublish\":true,\"pausedAndResumed\":true,\"startedLater\":true,\"regraded\":2,\"preservedHumanReviewAndCRM\":true,\"isolatedOtherAccount\":true,\"browserErrors\":0}",
+      "error": ""
+    },
+    {
+      "script": "ui_smoke.cjs",
+      "passed": true,
+      "output": "{\"errors\":[],\"workflow\":\"account → source → score → review → CRM; publish → retrieve → draft → blocked send\",\"screenshots\":3}",
+      "error": ""
+    },
+    {
+      "script": "ui_advanced.cjs",
+      "passed": true,
+      "output": "{\"errors\":[],\"workflows\":[\"knowledge file import → publish → versions → hybrid search\",\"customer association → undo\",\"permission evidence → pending → revoke\",\"durable blocked delivery queue\"]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v03.cjs",
+      "passed": true,
+      "output": "{\"errors\":[],\"workflows\":[\"FAQ → shadow evaluation → review → automatic-mode block\",\"model configuration without provider request\",\"backup → delete customer → restore → deletion replay, secrets cleared and mode reset\"]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v04.cjs",
+      "passed": true,
+      "output": "{\"csv\":\"custom mapping, duplicate, error and background completion\",\"timeline\":\"manual inbound/reply\",\"cost\":\"CNY25.50\",\"analytics\":\"unknown stays unknown, response600s, cohort window\",\"contract\":79,\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v05.cjs",
+      "passed": true,
+      "output": "{\"paging\":\"30 rows, next/previous server cursor\",\"search\":\"old record beyond first page\",\"export\":\"real filtered CSV download\",\"customer\":\"query and select beyond initial choices\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v06.cjs",
+      "passed": true,
+      "output": "{\"masked\":\"customer list/detail/default CSV\",\"reveal\":\"role grant, own password, purpose, 60-second close\",\"member\":\"owner reauthentication, grant/revoke and session invalidation\",\"edit\":\"hidden contacts preserved\",\"full_export\":\"explicit owner purpose\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v07.cjs",
+      "passed": true,
+      "output": "{\"tasks\":\"owner password, account-scoped pause/resume\",\"workflow\":\"pause score → ingest → no lead → resume → exactly one scored lead\",\"audit\":\"distinct system task actor, type and fixed identity visible\",\"errors\":[]}",
+      "error": ""
+    },
+    {
+      "script": "ui_v08.cjs",
+      "passed": true,
+      "output": "{\"events\":\"failed list, safe history, wrong-password rejection, explicit retry and completed effect\",\"idempotency\":\"old version rejected, exactly one lead\",\"audit\":\"account-scoped read-only viewer has history and no retry\",\"errors\":[]}",
+      "error": ""
+    }
+  ]
+}

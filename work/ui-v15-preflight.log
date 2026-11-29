@@ -1,0 +1,1 @@
+{"upload":"new file clears stale preview; blank PDF rejected; retry clears error; in-flight form changes discard old response; draft persisted","formats":["txt","md","docx","pdf"],"large_roundtrip_characters":179999,"concurrent":"two frozen workers returned complete text; authenticated API remains available","errors":[]}

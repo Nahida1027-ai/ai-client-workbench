@@ -1,0 +1,99 @@
+{
+  "version": "0.15.0",
+  "published_at": "2026-11-06T05:45:13+00:00",
+  "directory": "E:\\ai get client\\outputs\\v0.15.0",
+  "exe_sha256": "9C4D0219178115CD61B1BCA9A05DC2D65CDCE6751788DEDB58D8C844BCDC583E",
+  "exe_bytes": 15327033,
+  "source_sha256": "e217630b0238596373f966d508d43d5f375be976e7de096ba4b0f953bae9f543",
+  "tests": 242,
+  "ui_suites": 14,
+  "schema_version": 12,
+  "api_paths": 72,
+  "source_files": 113,
+  "full_prd_complete": false,
+  "evidence_directory": "E:\\ai get client\\work\\evidence-v15",
+  "ui_note": "First seven suites retained from the same final EXE and isolated database; last seven completed after restarting the stopped helper. Identity undo harness now awaits saved response and exact row refresh, including a deliberately delayed response. Prior failure retained. No application or app/tests changes.",
+  "cleanup": {
+    "owned_helper_pids_stopped": [
+      60020,
+      56804
+    ],
+    "owned_helper_remaining": 0,
+    "test_ready_and_cookie_files_removed": true,
+    "scheduled_backup_tasks_present": 0
+  },
+  "files": {
+    "AIClientWorkbench-source.zip": {
+      "bytes": 404752,
+      "sha256": "eb92b7b00236cabb56108dfe634d0389e41817dd880add2dc1ba125bd6d8c6e8"
+    },
+    "AIClientWorkbench.exe": {
+      "bytes": 15327033,
+      "sha256": "9c4d0219178115cd61b1bca9a05dc2d65cdce6751788dedb58d8c844bcdc583e"
+    },
+    "API接口说明.md": {
+      "bytes": 19312,
+      "sha256": "82a2d32a5c0b8b2ef58134f91aa607fe71af844541484f2ce55d4c1b2465b6be"
+    },
+    "openapi.json": {
+      "bytes": 348088,
+      "sha256": "edb28a1391c63fc268d0043b9b38358f02407aa6a4df549c1a38b597e20bdbfd"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 89,
+      "sha256": "e66c6d8fe0b9f6f0a964319898c21e49e1130c5a66df8ef23dbfd325d5bc137b"
+    },
+    "业务配置草案.md": {
+      "bytes": 2688,
+      "sha256": "5d50c53c1b7a54767137328a2961235bb56c91c88ab746041f2b17901ad22163"
+    },
+    "会话分派说明.md": {
+      "bytes": 5790,
+      "sha256": "8df6d5a71cd853d6935af8c724fe8ec5b90b2b34ebe4f82c58b1cf221d97fe04"
+    },
+    "使用说明.md": {
+      "bytes": 20847,
+      "sha256": "fce6db5d27522fe57b79ea177db84631dbb58651815a172f32f92ce1b8eacf4f"
+    },
+    "依赖核对.json": {
+      "bytes": 12432,
+      "sha256": "dab1397ce03e563e2d6c73931e7cf4d1ad988a5daaa7bdfadf99d150eb727f97"
+    },
+    "依赖核对说明.md": {
+      "bytes": 2601,
+      "sha256": "90786141f6a979929b430b985004adf9003a18dd2173991b55c2c41b89802164"
+    },
+    "双重验证说明.md": {
+      "bytes": 5212,
+      "sha256": "f61bbdf9d9f7a84b8a1fb9c9a0947ee469dbde23dace1c8699d39fcab366e641"
+    },
+    "备份恢复说明.md": {
+      "bytes": 6177,
+      "sha256": "fb9e6e4d87a5f6ba3ee1d739053b0492415fed21560a1e866e9f6106bd023af5"
+    },
+    "实现状态.md": {
+      "bytes": 21018,
+      "sha256": "90cb7265e841f073d3970e43de8ba5a53966a430c4b07a54950c2506bca85f31"
+    },
+    "搜索性能说明.md": {
+      "bytes": 3531,
+      "sha256": "0018365d685807c7404cc1d0bae5194ef24b2f6e7afd5f88ad94751ff599fcfb"
+    },
+    "文件处理说明.md": {
+      "bytes": 4439,
+      "sha256": "97c9e1d15864178f17879467be96f0a992dc1d98c340dca6b333e90d5816c2ac"
+    },
+    "测试报告.md": {
+      "bytes": 17780,
+      "sha256": "8a102cbd969169fb1578d446eb06db7f8c104393e7bfe06a833774ea1eb16a01"
+    },
+    "线索批量操作说明.md": {
+      "bytes": 4601,
+      "sha256": "2a8d56c12a9d728c33f22adf7cb9eb0c835bdbbc28e1b2ee9671a637333911a2"
+    },
+    "自动备份说明.md": {
+      "bytes": 5260,
+      "sha256": "72884cb28bbd27349baf706437064ed5ffefefb67d1db4e78b96937b0e95ace6"
+    }
+  }
+}

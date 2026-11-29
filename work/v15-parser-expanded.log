@@ -1,0 +1,40 @@
+E:\ai get client\tests\test_file_parsing.py:78: SyntaxWarning: invalid escape sequence '\u'
+  with patch.object(parsing,'run_worker',return_value=b'{"ok":false,"error":"\u6587\u4ef6\u7f16\u7801\u65e0\u6548"}'):
+test_environment_has_no_credentials_proxy_or_python_injection (tests.test_file_parsing.FileParsingTests.test_environment_has_no_credentials_proxy_or_python_injection) ... ok
+test_limits_reject_before_process_and_do_not_run_parser_in_parent (tests.test_file_parsing.FileParsingTests.test_limits_reject_before_process_and_do_not_run_parser_in_parent) ... ok
+test_os_kills_owned_child_after_abrupt_parent_exit (tests.test_file_parsing.FileParsingTests.test_os_kills_owned_child_after_abrupt_parent_exit) ... ok
+test_permission_rechecked_after_parse_and_audit_scoped (tests.test_file_parsing.FileParsingTests.test_permission_rechecked_after_parse_and_audit_scoped) ... ok
+test_pipe_short_reads_and_writes_preserve_bytes (tests.test_file_parsing.FileParsingTests.test_pipe_short_reads_and_writes_preserve_bytes) ... ok
+test_real_large_unicode_and_special_filename_roundtrip (tests.test_file_parsing.FileParsingTests.test_real_large_unicode_and_special_filename_roundtrip) ... ok
+test_real_memory_and_cpu_job_limits (tests.test_file_parsing.FileParsingTests.test_real_memory_and_cpu_job_limits) ... ok
+test_real_process_count_limit_and_descendant_cleanup (tests.test_file_parsing.FileParsingTests.test_real_process_count_limit_and_descendant_cleanup) ... ok
+test_real_timeout_output_flood_and_crash_are_bounded_and_reaped (tests.test_file_parsing.FileParsingTests.test_real_timeout_output_flood_and_crash_are_bounded_and_reaped) ... ok
+test_response_binding_and_error_allowlist (tests.test_file_parsing.FileParsingTests.test_response_binding_and_error_allowlist) ... ok
+test_two_concurrent_slots_and_release_after_invalid_response (tests.test_file_parsing.FileParsingTests.test_two_concurrent_slots_and_release_after_invalid_response) ... ok
+test_utf16_entities_and_multi_page_blank_pdf_rejected (tests.test_file_parsing.FileParsingTests.test_utf16_entities_and_multi_page_blank_pdf_rejected) ... ok
+test_real_parse_http_authentication_and_account_audit (tests.test_file_parsing_http.FileParsingHTTPTests.test_real_parse_http_authentication_and_account_audit) ... ok
+test_session_revoked_during_parse_cannot_receive_text (tests.test_file_parsing_http.FileParsingHTTPTests.test_session_revoked_during_parse_cannot_receive_text) ... ok
+test_accepted_inflight_receipt_keeps_quota_without_recreating_deleted_conversation (tests.test_advanced.AdvancedTests.test_accepted_inflight_receipt_keeps_quota_without_recreating_deleted_conversation) ... ok
+test_active_call_cannot_be_reconciled_as_unsent (tests.test_advanced.AdvancedTests.test_active_call_cannot_be_reconciled_as_unsent) ... ok
+test_chunks_preserve_every_character_and_offsets (tests.test_advanced.AdvancedTests.test_chunks_preserve_every_character_and_offsets) ... ok
+test_concurrent_dispatch_calls_connector_once (tests.test_advanced.AdvancedTests.test_concurrent_dispatch_calls_connector_once) ... ok
+test_customer_association_evidence_acl_and_undo (tests.test_advanced.AdvancedTests.test_customer_association_evidence_acl_and_undo) ... ok
+test_delivery_idempotency_and_quota (tests.test_advanced.AdvancedTests.test_delivery_idempotency_and_quota) ... ok
+test_doc_delete_removes_history_and_encrypted_index (tests.test_advanced.AdvancedTests.test_doc_delete_removes_history_and_encrypted_index) ... ok
+test_file_txt_docx_and_validation (tests.test_advanced.AdvancedTests.test_file_txt_docx_and_validation) ... ok
+test_first_user_cannot_create_ownerless_workspace (tests.test_advanced.AdvancedTests.test_first_user_cannot_create_ownerless_workspace) ... ok
+test_history_restore_creates_new_unpublished_version (tests.test_advanced.AdvancedTests.test_history_restore_creates_new_unpublished_version) ... ok
+test_hybrid_search_filters_scope_and_stale_versions (tests.test_advanced.AdvancedTests.test_hybrid_search_filters_scope_and_stale_versions) ... ok
+test_pdf_extract_real_text_and_reject_scan (tests.test_advanced.AdvancedTests.test_pdf_extract_real_text_and_reject_scan) ... ok
+test_pending_evidence_cannot_grant_permission (tests.test_advanced.AdvancedTests.test_pending_evidence_cannot_grant_permission) ... ok
+test_permission_without_application_namespace_is_not_valid (tests.test_advanced.AdvancedTests.test_permission_without_application_namespace_is_not_valid) ... ok
+test_privacy_deletion_cannot_reset_used_platform_quota (tests.test_advanced.AdvancedTests.test_privacy_deletion_cannot_reset_used_platform_quota) ... ok
+test_restart_marks_inflight_unknown (tests.test_advanced.AdvancedTests.test_restart_marks_inflight_unknown) ... ok
+test_schema_v1_upgrade_preserves_existing_encrypted_record (tests.test_advanced.AdvancedTests.test_schema_v1_upgrade_preserves_existing_encrypted_record) ... ok
+test_takeover_and_revoke_cancel_queued_job (tests.test_advanced.AdvancedTests.test_takeover_and_revoke_cancel_queued_job) ... ok
+test_timeout_unknown_holds_quota_and_never_retries (tests.test_advanced.AdvancedTests.test_timeout_unknown_holds_quota_and_never_retries) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 22.980s
+
+OK

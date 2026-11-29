@@ -1,0 +1,212 @@
+test_account_acl_on_reads_writes_actions (tests.test_workflows.WorkflowTests.test_account_acl_on_reads_writes_actions) ... ok
+test_csv_validation_preview_import_dedup (tests.test_workflows.WorkflowTests.test_csv_validation_preview_import_dedup) ... ok
+test_delete_source_cascades_and_backup_integrity (tests.test_workflows.WorkflowTests.test_delete_source_cascades_and_backup_integrity) ... ok
+test_dpapi_and_password (tests.test_workflows.WorkflowTests.test_dpapi_and_password) ... ok
+test_encrypted_payload_at_rest (tests.test_workflows.WorkflowTests.test_encrypted_payload_at_rest) ... ok
+test_evidence_from_model_must_exist (tests.test_workflows.WorkflowTests.test_evidence_from_model_must_exist) ... ok
+test_expired_knowledge_not_publishable (tests.test_workflows.WorkflowTests.test_expired_knowledge_not_publishable) ... ok
+test_high_score_does_not_grant_contact (tests.test_workflows.WorkflowTests.test_high_score_does_not_grant_contact) ... ok
+test_knowledge_publish_and_isolation (tests.test_workflows.WorkflowTests.test_knowledge_publish_and_isolation) ... ok
+test_negation_unknown_time_and_noise (tests.test_workflows.WorkflowTests.test_negation_unknown_time_and_noise) ... ok
+test_oauth_state_and_redirect_are_validated (tests.test_workflows.WorkflowTests.test_oauth_state_and_redirect_are_validated) ... ok
+test_optimistic_concurrency (tests.test_workflows.WorkflowTests.test_optimistic_concurrency) ... ok
+test_readonly_and_special_roles (tests.test_workflows.WorkflowTests.test_readonly_and_special_roles) ... ok
+test_reanalysis_preserves_review_and_crm (tests.test_workflows.WorkflowTests.test_reanalysis_preserves_review_and_crm) ... ok
+test_retention_preserves_confirmed_but_removes_expired_unreviewed (tests.test_workflows.WorkflowTests.test_retention_preserves_confirmed_but_removes_expired_unreviewed) ... ERROR
+test_rules_idempotent_internal_only (tests.test_workflows.WorkflowTests.test_rules_idempotent_internal_only) ... ok
+test_settings_cannot_enable_unimplemented_sender (tests.test_workflows.WorkflowTests.test_settings_cannot_enable_unimplemented_sender) ... ok
+test_source_dedup_and_one_lead (tests.test_workflows.WorkflowTests.test_source_dedup_and_one_lead) ... ok
+test_takeover_invalidates_old_draft_and_suppression (tests.test_workflows.WorkflowTests.test_takeover_invalidates_old_draft_and_suppression) ... ok
+test_ai_silence_is_unknown_and_latest_manual_evaluation_is_explicit (tests.test_imports_analytics.ImportAnalyticsTests.test_ai_silence_is_unknown_and_latest_manual_evaluation_is_explicit) ... ok
+test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released (tests.test_imports_analytics.ImportAnalyticsTests.test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released) ... ERROR
+test_cohorts_mature_and_editing_crm_keeps_original_attribution (tests.test_imports_analytics.ImportAnalyticsTests.test_cohorts_mature_and_editing_crm_keeps_original_attribution) ... ok
+test_csv_rejects_duplicate_headers_overflow_and_cross_account_mapping (tests.test_imports_analytics.ImportAnalyticsTests.test_csv_rejects_duplicate_headers_overflow_and_cross_account_mapping) ... ok
+test_expired_staging_is_removed (tests.test_imports_analytics.ImportAnalyticsTests.test_expired_staging_is_removed) ... ok
+test_interrupted_row_rolls_back_source_audit_index_and_checkpoint (tests.test_imports_analytics.ImportAnalyticsTests.test_interrupted_row_rolls_back_source_audit_index_and_checkpoint) ... ERROR
+test_mapping_background_progress_and_duplicate_summary (tests.test_imports_analytics.ImportAnalyticsTests.test_mapping_background_progress_and_duplicate_summary) ... ERROR
+test_missing_metrics_are_unknown_and_system_ack_is_not_first_response (tests.test_imports_analytics.ImportAnalyticsTests.test_missing_metrics_are_unknown_and_system_ack_is_not_first_response) ... ok
+test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it (tests.test_imports_analytics.ImportAnalyticsTests.test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it) ... ERROR
+test_record_type_confusion_cannot_overwrite_source_as_customer (tests.test_imports_analytics.ImportAnalyticsTests.test_record_type_confusion_cannot_overwrite_source_as_customer) ... ERROR
+test_replays_previously_committed_row_from_older_importer_without_double_count (tests.test_imports_analytics.ImportAnalyticsTests.test_replays_previously_committed_row_from_older_importer_without_double_count) ... ERROR
+test_revoked_import_owner_pauses_and_new_authorized_owner_resumes (tests.test_imports_analytics.ImportAnalyticsTests.test_revoked_import_owner_pauses_and_new_authorized_owner_resumes) ... ERROR
+test_accepted_inflight_receipt_keeps_quota_without_recreating_deleted_conversation (tests.test_advanced.AdvancedTests.test_accepted_inflight_receipt_keeps_quota_without_recreating_deleted_conversation) ... ok
+test_active_call_cannot_be_reconciled_as_unsent (tests.test_advanced.AdvancedTests.test_active_call_cannot_be_reconciled_as_unsent) ... ok
+test_chunks_preserve_every_character_and_offsets (tests.test_advanced.AdvancedTests.test_chunks_preserve_every_character_and_offsets) ... ok
+test_concurrent_dispatch_calls_connector_once (tests.test_advanced.AdvancedTests.test_concurrent_dispatch_calls_connector_once) ... ok
+test_customer_association_evidence_acl_and_undo (tests.test_advanced.AdvancedTests.test_customer_association_evidence_acl_and_undo) ... ok
+test_delivery_idempotency_and_quota (tests.test_advanced.AdvancedTests.test_delivery_idempotency_and_quota) ... ok
+test_doc_delete_removes_history_and_encrypted_index (tests.test_advanced.AdvancedTests.test_doc_delete_removes_history_and_encrypted_index) ... ok
+test_file_txt_docx_and_validation (tests.test_advanced.AdvancedTests.test_file_txt_docx_and_validation) ... ok
+test_first_user_cannot_create_ownerless_workspace (tests.test_advanced.AdvancedTests.test_first_user_cannot_create_ownerless_workspace) ... ok
+test_history_restore_creates_new_unpublished_version (tests.test_advanced.AdvancedTests.test_history_restore_creates_new_unpublished_version) ... ok
+test_hybrid_search_filters_scope_and_stale_versions (tests.test_advanced.AdvancedTests.test_hybrid_search_filters_scope_and_stale_versions) ... ok
+test_pdf_extract_real_text_and_reject_scan (tests.test_advanced.AdvancedTests.test_pdf_extract_real_text_and_reject_scan) ... ok
+test_pending_evidence_cannot_grant_permission (tests.test_advanced.AdvancedTests.test_pending_evidence_cannot_grant_permission) ... ok
+test_permission_without_application_namespace_is_not_valid (tests.test_advanced.AdvancedTests.test_permission_without_application_namespace_is_not_valid) ... ok
+test_privacy_deletion_cannot_reset_used_platform_quota (tests.test_advanced.AdvancedTests.test_privacy_deletion_cannot_reset_used_platform_quota) ... ok
+test_restart_marks_inflight_unknown (tests.test_advanced.AdvancedTests.test_restart_marks_inflight_unknown) ... ok
+test_schema_v1_upgrade_preserves_existing_encrypted_record (tests.test_advanced.AdvancedTests.test_schema_v1_upgrade_preserves_existing_encrypted_record) ... ok
+test_takeover_and_revoke_cancel_queued_job (tests.test_advanced.AdvancedTests.test_takeover_and_revoke_cancel_queued_job) ... ok
+test_timeout_unknown_holds_quota_and_never_retries (tests.test_advanced.AdvancedTests.test_timeout_unknown_holds_quota_and_never_retries) ... ok
+test_changing_mode_cancels_pending_automatic_jobs (tests.test_autocare.AutoCareTests.test_changing_mode_cancels_pending_automatic_jobs) ... ok
+test_deleting_faq_also_removes_derived_shadow_records_and_drafts (tests.test_autocare.AutoCareTests.test_deleting_faq_also_removes_derived_shadow_records_and_drafts) ... ok
+test_each_evaluation_is_idempotent (tests.test_autocare.AutoCareTests.test_each_evaluation_is_idempotent) ... ok
+test_explicit_refusal_creates_suppression (tests.test_autocare.AutoCareTests.test_explicit_refusal_creates_suppression) ... ok
+test_manual_shadow_samples_do_not_enable_automatic_mode (tests.test_autocare.AutoCareTests.test_manual_shadow_samples_do_not_enable_automatic_mode) ... ok
+test_qualified_automatic_reply_still_uses_permission_and_delivery_gateway (tests.test_autocare.AutoCareTests.test_qualified_automatic_reply_still_uses_permission_and_delivery_gateway) ... ok
+test_serious_review_disables_automatic_mode (tests.test_autocare.AutoCareTests.test_serious_review_disables_automatic_mode) ... ok
+test_unknown_question_and_risky_request_transfer_to_human (tests.test_autocare.AutoCareTests.test_unknown_question_and_risky_request_transfer_to_human) ... ok
+
+======================================================================
+ERROR: test_retention_preserves_confirmed_but_removes_expired_unreviewed (tests.test_workflows.WorkflowTests.test_retention_preserves_confirmed_but_removes_expired_unreviewed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_workflows.py", line 177, in test_retention_preserves_confirmed_but_removes_expired_unreviewed
+    result=self.svc.retention_cleanup()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\service.py", line 780, in retention_cleanup
+    actor=self.systems.issue('retention.cleanup',account_id,source['id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+======================================================================
+ERROR: test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released (tests.test_imports_analytics.ImportAnalyticsTests.test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_imports_analytics.py", line 59, in test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released
+    with self.assertRaises(sqlite3.IntegrityError):self.svc.imports.process(1)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 174, in process
+    return self._process(limit)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 197, in _process
+    actor=self.core.systems.issue('source.import',current['account_id'],job_id,current['owner_id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+======================================================================
+ERROR: test_interrupted_row_rolls_back_source_audit_index_and_checkpoint (tests.test_imports_analytics.ImportAnalyticsTests.test_interrupted_row_rolls_back_source_audit_index_and_checkpoint)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_imports_analytics.py", line 43, in test_interrupted_row_rolls_back_source_audit_index_and_checkpoint
+    with self.assertRaises(RuntimeError):self.svc.imports.process(1)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 174, in process
+    return self._process(limit)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 197, in _process
+    actor=self.core.systems.issue('source.import',current['account_id'],job_id,current['owner_id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+======================================================================
+ERROR: test_mapping_background_progress_and_duplicate_summary (tests.test_imports_analytics.ImportAnalyticsTests.test_mapping_background_progress_and_duplicate_summary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_imports_analytics.py", line 28, in test_mapping_background_progress_and_duplicate_summary
+    self.svc.imports.commit(self.owner,job['id'],job['version']);self.svc.imports.process(1)
+                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 174, in process
+    return self._process(limit)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 197, in _process
+    actor=self.core.systems.issue('source.import',current['account_id'],job_id,current['owner_id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+======================================================================
+ERROR: test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it (tests.test_imports_analytics.ImportAnalyticsTests.test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_imports_analytics.py", line 75, in test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it
+    job=self.job();self.svc.imports.process(1);backup=self.store.backup()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 174, in process
+    return self._process(limit)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 197, in _process
+    actor=self.core.systems.issue('source.import',current['account_id'],job_id,current['owner_id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+======================================================================
+ERROR: test_record_type_confusion_cannot_overwrite_source_as_customer (tests.test_imports_analytics.ImportAnalyticsTests.test_record_type_confusion_cannot_overwrite_source_as_customer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_imports_analytics.py", line 138, in test_record_type_confusion_cannot_overwrite_source_as_customer
+    job=self.job();self.svc.imports.process(1);source=self.svc.list(self.owner,'source')[0]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 174, in process
+    return self._process(limit)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 197, in _process
+    actor=self.core.systems.issue('source.import',current['account_id'],job_id,current['owner_id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+======================================================================
+ERROR: test_replays_previously_committed_row_from_older_importer_without_double_count (tests.test_imports_analytics.ImportAnalyticsTests.test_replays_previously_committed_row_from_older_importer_without_double_count)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_imports_analytics.py", line 51, in test_replays_previously_committed_row_from_older_importer_without_double_count
+    self.svc.imports.process(10);result=self.svc.imports.get(self.owner,job['id'])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 174, in process
+    return self._process(limit)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 197, in _process
+    actor=self.core.systems.issue('source.import',current['account_id'],job_id,current['owner_id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+======================================================================
+ERROR: test_revoked_import_owner_pauses_and_new_authorized_owner_resumes (tests.test_imports_analytics.ImportAnalyticsTests.test_revoked_import_owner_pauses_and_new_authorized_owner_resumes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_imports_analytics.py", line 70, in test_revoked_import_owner_pauses_and_new_authorized_owner_resumes
+    self.svc.imports.process();self.assertEqual(self.svc.imports.get(self.owner,job['id'])['status'],'PAUSED')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 174, in process
+    return self._process(limit)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\imports.py", line 197, in _process
+    actor=self.core.systems.issue('source.import',current['account_id'],job_id,current['owner_id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai get client\app\system_tasks.py", line 49, in issue
+    self.issued.add(actor)
+  File "C:\Users\legion\AppData\Local\Programs\Python\Python312\Lib\_weakrefset.py", line 88, in add
+    self.data.add(ref(item, self._remove))
+TypeError: unhashable type: 'SystemActor'
+
+----------------------------------------------------------------------
+Ran 58 tests in 50.544s
+
+FAILED (errors=8)

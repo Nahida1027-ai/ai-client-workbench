@@ -1,0 +1,62 @@
+{
+  "version": "0.17.0",
+  "source_sha256": "b1a930bf25ea54794a9888ce05d52cd0b5668834aca73d2bc55ca9b5fcb66c6a",
+  "passed": true,
+  "backup_bytes": 679178240,
+  "records": 201036,
+  "events": 100006,
+  "seconds": 210.44,
+  "memory": {
+    "peak_working_bytes": 460021760,
+    "working_bytes": 68673536,
+    "private_bytes": 56418304
+  },
+  "progress_lines": 676,
+  "phases": [
+    "waiting",
+    "rollback",
+    "integrity",
+    "stage_copy",
+    "validate",
+    "validate_aux",
+    "deletions",
+    "safety",
+    "sanitize",
+    "install",
+    "complete"
+  ],
+  "removed": 2,
+  "preserved_current_safety": {
+    "copied": 12,
+    "inserted": 1,
+    "identity_revocations": 6
+  },
+  "scope": "同机同Windows用户，十万来源/十万线索及额外合成业务记录、十万完成事件/执行元数据；真实MFA及HTTP阶段流，备份大于512MiB，删除/撤权/因素/额度/预算保留与完整性均核对。不是异机迁移、物理断电或24小时RPO的验收。",
+  "backup_name": "backup_20261111_222415_458473.sqlite3",
+  "event_counts": {
+    "backup": {
+      "total": 100007,
+      "completed": 100000,
+      "completed_sources": 100000,
+      "completed_source_metadata": 100000
+    },
+    "restored": {
+      "total": 100006,
+      "completed": 99999,
+      "completed_sources": 99999,
+      "completed_source_metadata": 99999
+    }
+  },
+  "record_counts": {
+    "backup": {
+      "lead": 99994,
+      "source": 100994
+    },
+    "restored": {
+      "lead": 99993,
+      "source": 100993
+    }
+  },
+  "event_counts_verified_after_measurement": true,
+  "current_security_snapshot_verified": true
+}

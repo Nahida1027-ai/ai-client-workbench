@@ -1,0 +1,28 @@
+const {chromium}=require('C:/Users/legion/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs=require('fs'),path=require('path'),assert=require('assert');
+(async()=>{
+ const ready=JSON.parse(fs.readFileSync(path.join(__dirname,process.env.READY_FILE||'v04-ready.json'),'utf8'));
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ const p=await browser.newPage({viewport:{width:1440,height:1100}}),errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.accept());
+ await require('./ui_mfa.cjs').login(p,ready);await p.waitForSelector('.cards');
+ await p.locator('[data-nav=source]').click();await p.locator('[data-action=import]').click();
+ await p.locator('[name=basis]').fill('测试中经授权的官方导出资料');
+ await p.locator('input[type=file]').setInputFiles({name:'自定义来源.csv',mimeType:'text/csv',buffer:Buffer.from('编号,原文,昵称\nv04-first,请问软件如何安装,测试客户\nv04-first,请问软件如何安装,测试客户\nv04-empty,,未知\n')});
+ await p.getByRole('button',{name:'读取列名',exact:true}).click();await p.locator('#mapping-form').waitFor();
+ assert.equal(await p.locator('[data-map=content_text]').inputValue(),'原文');await p.getByRole('button',{name:'按此映射校验全部行',exact:true}).click();
+ await p.locator('#commit-import').waitFor();await p.locator('#commit-import').click();
+ await p.getByRole('cell',{name:'已完成',exact:true}).waitFor({timeout:30000});
+ assert((await p.locator('#content').textContent()).includes('1 / 1 / 1'));
+ await p.screenshot({path:path.join(__dirname,'ui-v04-imports.png')});
+ const downloaded=p.waitForEvent('download');await p.getByRole('button',{name:'导出错误行号',exact:true}).first().click();assert((await downloaded).suggestedFilename().endsWith('.csv'));
+ await p.locator('[data-nav=cost]').click();await p.locator('[data-action=new]').click();await p.locator('[name=category]').selectOption('模型');await p.locator('[name=amount]').fill('25.50');await p.locator('[name=evidence]').fill('测试实际账单，不是估算价格');await p.locator('#edit-form button[type=submit]').click();await p.locator('#dialog').waitFor({state:'hidden'});
+ await p.locator('[data-nav=conversation]').click();await p.locator('tr[data-record]').first().click();await p.getByRole('button',{name:'登记实际咨询或答复',exact:true}).click();
+ await p.locator('[name=type]').selectOption('入站咨询');await p.locator('[name=content]').fill('软件如何安装？');await p.locator('[name=occurred_at]').fill(new Date(Date.now()-600000).toISOString());await p.getByRole('button',{name:'保存服务记录',exact:true}).click();await p.locator('#dialog').waitFor({state:'hidden'});
+ await p.locator('tr[data-record]').first().click();await p.getByRole('button',{name:'登记实际咨询或答复',exact:true}).click();await p.locator('[name=type]').selectOption('人工服务答复');await p.locator('[name=content]').fill('已在平台人工答复：请从官网下载软件安装包。');await p.getByRole('button',{name:'保存服务记录',exact:true}).click();await p.locator('#dialog').waitFor({state:'hidden'});
+ await p.locator('tr[data-record]').first().click();await p.getByRole('button',{name:'查看客服时间线',exact:true}).click();await p.getByText('已在平台人工答复：请从官网下载软件安装包。',{exact:true}).waitFor();await p.screenshot({path:path.join(__dirname,'ui-v04-timeline.png')});await p.locator('#dialog [data-close]').click();
+ await p.locator('[data-nav=metrics]').click();await p.getByRole('heading',{name:'实际成本与有效线索成本'}).waitFor();const text=await p.locator('#content').textContent();assert(text.includes('CNY 25.50'));const seconds=Number(text.match(/含人工记录：(\d+) 秒/)?.[1]);assert(seconds>=595&&seconds<=630);assert(text.includes('送达：暂无平台证据'));
+ await p.locator('#report-days').selectOption('90');await p.waitForFunction(()=>document.querySelector('#report-days')?.value==='90'&&document.querySelector('#content').textContent.includes('连续 90 天'));
+ await p.screenshot({path:path.join(__dirname,'ui-v04-analytics.png')});
+ const spec=await p.evaluate(async()=>{const r=await fetch('/api/openapi.json');return r.json();});assert.equal(spec.openapi,'3.1.0');assert(spec.paths['/api/imports/commit']);assert(!spec.paths['/api/webhooks/douyin']);
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({csv:'custom mapping, duplicate, error and background completion',timeline:'manual inbound/reply',cost:'CNY25.50',analytics:'unknown stays unknown, response600s, cohort window',contract:Object.keys(spec.paths).length,errors}));await browser.close();
+})().catch(e=>{console.error(e);process.exit(1);});

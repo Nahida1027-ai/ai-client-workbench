@@ -1,0 +1,30 @@
+{
+  "version": "0.14.0",
+  "source_sha256": "716abaa671d44a9e244b81ac55f9685db5ad697801b085a3efd9a109a0f8f9bc",
+  "sources": 100000,
+  "leads": 100000,
+  "concurrent_staff": 10,
+  "requests": {
+    "list": {
+      "count": 120,
+      "p50_ms": 101.42,
+      "p95_ms": 465.06,
+      "max_ms": 606.2
+    },
+    "detail": {
+      "count": 120,
+      "p50_ms": 16.97,
+      "p95_ms": 36.87,
+      "max_ms": 55.5
+    },
+    "search": {
+      "count": 40,
+      "p50_ms": 340.11,
+      "p95_ms": 403.52,
+      "max_ms": 416.35
+    }
+  },
+  "database_bytes": 531906560,
+  "platform_calls": 0,
+  "scope": "纯合成资料，经过实际本机HTTP、登录会话及账号权限；列表/详情各120请求，搜索40请求；未调用平台或模型；不证明业务质量、长期可用性或真实平台时延"
+}

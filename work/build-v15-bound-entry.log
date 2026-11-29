@@ -1,0 +1,21 @@
+205 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+205 INFO: Python: 3.12.2
+232 INFO: Platform: Windows-11-10.0.26200-SP0
+232 INFO: Python environment: E:\ai get client\.venv
+232 INFO: wrote work\AIClientWorkbench.spec
+242 INFO: Module search paths (PYTHONPATH):
+['E:\\ai get client',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312',
+ 'E:\\ai get client\\.venv',
+ 'E:\\ai get client\\.venv\\Lib\\site-packages',
+ 'E:\\ai get client']
+776 INFO: Appending 'datas' from .spec
+777 INFO: checking Analysis
+1046 INFO: checking PYZ
+1109 INFO: checking PKG
+1280 INFO: Bootloader E:\ai get client\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+1280 INFO: checking EXE
+1309 INFO: Build complete! The results are available in: E:\ai get client\work\candidate

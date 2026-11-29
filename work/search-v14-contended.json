@@ -1,0 +1,43 @@
+{
+  "version": "0.14.0",
+  "source_sha256": "e89324b04ed26c90c0acce2f388e71a9c37690040dad6d9eae200bd5159f06cc",
+  "leads": 100000,
+  "concurrent_staff": 10,
+  "requests": {
+    "common": {
+      "count": 20,
+      "p50_ms": 1139.65,
+      "p95_ms": 1393.53,
+      "max_ms": 1403.21
+    },
+    "account_scope": {
+      "count": 20,
+      "p50_ms": 247.39,
+      "p95_ms": 286.4,
+      "max_ms": 317.32
+    },
+    "older_rare": {
+      "count": 20,
+      "p50_ms": 1320.65,
+      "p95_ms": 1637.83,
+      "max_ms": 1758.69
+    },
+    "absent": {
+      "count": 20,
+      "p50_ms": 1356.06,
+      "p95_ms": 1731.24,
+      "max_ms": 1733.78
+    },
+    "next_page": {
+      "count": 20,
+      "p50_ms": 1117.66,
+      "p95_ms": 1365.94,
+      "max_ms": 1426.13
+    }
+  },
+  "platform_calls": 0,
+  "measured_requests": 100,
+  "next_page_preparation_requests": 20,
+  "scope": "十万条合成线索、真实MFA/HTTP；高频词、账号筛选、第一页之外唯一旧记录、无结果及后续翻页各20次；另20次为翻页准备。不代表所有搜索词、繁忙后台或真实平台时延。",
+  "passed": false
+}

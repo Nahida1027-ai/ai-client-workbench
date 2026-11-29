@@ -1,0 +1,14 @@
+test_code_single_use_concurrent_verification_and_clock_rollback (tests.test_mfa.MFALifecycleTests.test_code_single_use_concurrent_verification_and_clock_rollback) ... ok
+test_enrollment_is_confirmed_and_secret_protected_and_codes_only_hashes (tests.test_mfa.MFALifecycleTests.test_enrollment_is_confirmed_and_secret_protected_and_codes_only_hashes) ... ok
+test_owner_reset_changes_both_member_credentials_and_cannot_reset_owner (tests.test_mfa.MFALifecycleTests.test_owner_reset_changes_both_member_credentials_and_cannot_reset_owner) ... ok
+test_pending_binding_expires_and_wrong_session_epoch_cannot_replace (tests.test_mfa.MFALifecycleTests.test_pending_binding_expires_and_wrong_session_epoch_cannot_replace) ... ok
+test_published_rfc_6238_sha1_vectors_and_drift_window (tests.test_mfa.MFALifecycleTests.test_published_rfc_6238_sha1_vectors_and_drift_window) ... ok
+test_rate_limit_survives_restart_and_invalid_input_is_counted (tests.test_mfa.MFALifecycleTests.test_rate_limit_survives_restart_and_invalid_input_is_counted) ... ok
+test_recovery_code_is_single_use_and_requires_rebinding_after_restart (tests.test_mfa.MFALifecycleTests.test_recovery_code_is_single_use_and_requires_rebinding_after_restart) ... ok
+test_regenerated_codes_invalidate_previous_codes_and_sessions (tests.test_mfa.MFALifecycleTests.test_regenerated_codes_invalidate_previous_codes_and_sessions) ... ok
+test_restore_keeps_current_factor_used_steps_codes_and_throttle (tests.test_mfa.MFALifecycleTests.test_restore_keeps_current_factor_used_steps_codes_and_throttle) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.114s
+
+OK

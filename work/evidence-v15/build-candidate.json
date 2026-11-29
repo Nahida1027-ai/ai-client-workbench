@@ -1,0 +1,17 @@
+{
+  "version": "0.15.0",
+  "source_sha256": "e217630b0238596373f966d508d43d5f375be976e7de096ba4b0f953bae9f543",
+  "exe_sha256": "9C4D0219178115CD61B1BCA9A05DC2D65CDCE6751788DEDB58D8C844BCDC583E",
+  "exe_bytes": 15327033,
+  "tests": 242,
+  "build_inputs_sha256": {
+    "requirements.txt": "2007c331e70d3f5c3de73e3b3df03e991cfd628b44861593d5984eb24a61196b",
+    "requirements-build.txt": "3ebf60277ca4eca29e69d7c68e89c218c83468346b9b3b6636985995b21faf20",
+    "requirements-bootstrap.txt": "c9fdcdaeb8c2baa937488f13986836cebd9f195f5b767f0270b1e6854fc6dcad",
+    "requirements-lock-win64.txt": "30bf4e27bd5bbba3eff46291ed321e5713ea319199815a608fba131bb97144c9",
+    "build.ps1": "517a556b54c399e5c0bf66f692528db1e8dcd1dab129cd1173242737de86f818",
+    "work/build_candidate.py": "1eaf4e25739b77e9b60334321f6a2864eef8f088dc0d52ffd998186ed35985a5",
+    "launcher.py": "300a5e7c805589fb0eaa007a2da0e45d0f6024f2eccd6c28ce46abf50a1e960a"
+  },
+  "dependencies_sha256": "b274405f9d08c98a241a966c0f2cc41cdebf677b93ddc67979cd19325cf51c0e"
+}

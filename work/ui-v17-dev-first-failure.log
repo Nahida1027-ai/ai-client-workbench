@@ -1,0 +1,6 @@
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'id')
+    at eval (eval at evaluate (:311:30), <anonymous>:5:53)
+    at async <anonymous>:337:30
+    at verify (E:\ai get client\work\ui_v17.cjs:39:32) {
+  log: []
+}

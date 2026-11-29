@@ -1,0 +1,7 @@
+Exception: E:\ai get client\work\run-v17-gates.ps1:20
+Line |
+  20 |  … EXITCODE -ne 0) { throw "$Name failed with exit code $LASTEXITCODE" }
+     |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | dependency failed with exit code 1
+
+

@@ -1,0 +1,78 @@
+203 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+203 INFO: Python: 3.12.2
+230 INFO: Platform: Windows-11-10.0.26200-SP0
+230 INFO: Python environment: E:\ai get client\.venv
+230 INFO: wrote work\AIClientWorkbench.spec
+244 INFO: Module search paths (PYTHONPATH):
+['E:\\ai get client',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312',
+ 'E:\\ai get client\\.venv',
+ 'E:\\ai get client\\.venv\\Lib\\site-packages',
+ 'E:\\ai get client']
+734 INFO: Appending 'datas' from .spec
+736 INFO: checking Analysis
+757 INFO: Building because E:\ai get client\app\web\enhancements.js changed
+757 INFO: Looking for Python shared library...
+757 INFO: Using Python shared library: C:\Users\legion\AppData\Local\Programs\Python\Python312\python312.dll
+757 INFO: Running Analysis Analysis-00.toc
+757 INFO: Target bytecode optimization level: 0
+757 INFO: Initializing module dependency graph...
+760 INFO: Initializing module graph hook caches...
+771 INFO: Analyzing modules for base_library.zip ...
+2401 INFO: Processing standard module hook 'hook-encodings.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3121 INFO: Processing standard module hook 'hook-math.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3768 INFO: Processing standard module hook 'hook-pickle.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4313 INFO: Processing standard module hook 'hook-heapq.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4663 INFO: Caching module dependency graph...
+4694 INFO: Analyzing E:\ai get client\launcher.py
+4707 INFO: Processing standard module hook 'hook-_ctypes.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4769 INFO: Processing standard module hook 'hook-xml.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4787 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4857 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+4859 INFO: SetuptoolsInfo: initializing cached setuptools info...
+6060 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6929 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7373 INFO: Processing standard module hook 'hook-platform.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7560 INFO: Processing standard module hook 'hook-webbrowser.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7581 INFO: Processing standard module hook 'hook-sqlite3.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8620 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+8623 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+9119 INFO: Processing standard module hook 'hook-_tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9149 INFO: Processing module hooks (post-graph stage)...
+9163 INFO: Processing standard module hook 'hook-_tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9172 INFO: Performing binary vs. data reclassification (938 entries)
+9684 INFO: Looking for ctypes DLLs
+9690 INFO: Analyzing run-time hooks ...
+9691 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9692 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9693 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9695 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9712 INFO: Creating base_library.zip...
+9724 INFO: Looking for dynamic libraries
+10338 INFO: Extra DLL search directories (AddDllDirectory): []
+10339 INFO: Extra DLL search directories (PATH): []
+11132 INFO: Warnings written to E:\ai get client\work\build\AIClientWorkbench\warn-AIClientWorkbench.txt
+11151 INFO: Graph cross-reference written to E:\ai get client\work\build\AIClientWorkbench\xref-AIClientWorkbench.html
+11181 INFO: checking PYZ
+11188 INFO: Building because toc changed
+11188 INFO: Building PYZ (ZlibArchive) E:\ai get client\work\build\AIClientWorkbench\PYZ-00.pyz
+11508 INFO: Building PYZ (ZlibArchive) E:\ai get client\work\build\AIClientWorkbench\PYZ-00.pyz completed successfully.
+11535 INFO: checking PKG
+11566 INFO: Building because toc changed
+11566 INFO: Building PKG (CArchive) AIClientWorkbench.pkg
+15514 INFO: Building PKG (CArchive) AIClientWorkbench.pkg completed successfully.
+15540 INFO: Bootloader E:\ai get client\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+15540 INFO: checking EXE
+15575 INFO: Rebuilding EXE-00.toc because AIClientWorkbench.exe missing
+15575 INFO: Building EXE from EXE-00.toc
+15575 INFO: Copying bootloader EXE to E:\ai get client\work\candidate\AIClientWorkbench.exe
+15666 INFO: Copying icon to EXE
+15737 INFO: Copying 0 resources to EXE
+15737 INFO: Embedding manifest in EXE
+15809 INFO: Appending PKG archive to EXE
+15918 INFO: Fixing EXE headers
+16259 INFO: Building EXE from EXE-00.toc completed successfully.
+16281 INFO: Build complete! The results are available in: E:\ai get client\work\candidate

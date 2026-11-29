@@ -1,0 +1,35 @@
+test_account_acl_on_reads_writes_actions (tests.test_workflows.WorkflowTests.test_account_acl_on_reads_writes_actions) ... ok
+test_csv_validation_preview_import_dedup (tests.test_workflows.WorkflowTests.test_csv_validation_preview_import_dedup) ... ok
+test_delete_source_cascades_and_backup_integrity (tests.test_workflows.WorkflowTests.test_delete_source_cascades_and_backup_integrity) ... ok
+test_dpapi_and_password (tests.test_workflows.WorkflowTests.test_dpapi_and_password) ... ok
+test_encrypted_payload_at_rest (tests.test_workflows.WorkflowTests.test_encrypted_payload_at_rest) ... ok
+test_evidence_from_model_must_exist (tests.test_workflows.WorkflowTests.test_evidence_from_model_must_exist) ... ok
+test_expired_knowledge_not_publishable (tests.test_workflows.WorkflowTests.test_expired_knowledge_not_publishable) ... ok
+test_high_score_does_not_grant_contact (tests.test_workflows.WorkflowTests.test_high_score_does_not_grant_contact) ... ok
+test_knowledge_publish_and_isolation (tests.test_workflows.WorkflowTests.test_knowledge_publish_and_isolation) ... ok
+test_negation_unknown_time_and_noise (tests.test_workflows.WorkflowTests.test_negation_unknown_time_and_noise) ... ok
+test_oauth_state_and_redirect_are_validated (tests.test_workflows.WorkflowTests.test_oauth_state_and_redirect_are_validated) ... ok
+test_optimistic_concurrency (tests.test_workflows.WorkflowTests.test_optimistic_concurrency) ... ok
+test_readonly_and_special_roles (tests.test_workflows.WorkflowTests.test_readonly_and_special_roles) ... ok
+test_reanalysis_preserves_review_and_crm (tests.test_workflows.WorkflowTests.test_reanalysis_preserves_review_and_crm) ... ok
+test_retention_preserves_confirmed_but_removes_expired_unreviewed (tests.test_workflows.WorkflowTests.test_retention_preserves_confirmed_but_removes_expired_unreviewed) ... ok
+test_rules_idempotent_internal_only (tests.test_workflows.WorkflowTests.test_rules_idempotent_internal_only) ... ok
+test_settings_cannot_enable_unimplemented_sender (tests.test_workflows.WorkflowTests.test_settings_cannot_enable_unimplemented_sender) ... ok
+test_source_dedup_and_one_lead (tests.test_workflows.WorkflowTests.test_source_dedup_and_one_lead) ... ok
+test_takeover_invalidates_old_draft_and_suppression (tests.test_workflows.WorkflowTests.test_takeover_invalidates_old_draft_and_suppression) ... ok
+test_embedding_validation_budget_and_fallback (tests.test_restore_models.RestoreModelTests.test_embedding_validation_budget_and_fallback) ... ok
+test_maintenance_drains_requests_and_blocks_new_work (tests.test_restore_models.RestoreModelTests.test_maintenance_drains_requests_and_blocks_new_work) ... ok
+test_rerank_uses_provider_indices_and_rejects_duplicates (tests.test_restore_models.RestoreModelTests.test_rerank_uses_provider_indices_and_rejects_duplicates) ... ok
+test_restore_rejects_wrong_password_path_and_corrupt_backup (tests.test_restore_models.RestoreModelTests.test_restore_rejects_wrong_password_path_and_corrupt_backup) ... ok
+test_restore_replays_deletion_and_keeps_current_users_and_counters (tests.test_restore_models.RestoreModelTests.test_restore_replays_deletion_and_keeps_current_users_and_counters) ... ok
+test_restore_stops_when_deletion_ledger_is_damaged (tests.test_restore_models.RestoreModelTests.test_restore_stops_when_deletion_ledger_is_damaged) ... ok
+test_semantic_failure_is_explicitly_degraded_to_local_search (tests.test_restore_models.RestoreModelTests.test_semantic_failure_is_explicitly_degraded_to_local_search) ... ok
+test_semantic_retrieval_recalls_nonlexical_query_with_valid_vectors (tests.test_restore_models.RestoreModelTests.test_semantic_retrieval_recalls_nonlexical_query_with_valid_vectors) ... ok
+test_transaction_checks_prevent_dangling_or_cross_account_references (tests.test_restore_models.RestoreModelTests.test_transaction_checks_prevent_dangling_or_cross_account_references) ... ok
+test_openapi_validates_and_covers_every_implemented_literal_route (tests.test_contract.ContractTests.test_openapi_validates_and_covers_every_implemented_literal_route) ... ok
+test_writable_record_shapes_reject_missing_required_and_nonfinite_amount (tests.test_contract.ContractTests.test_writable_record_shapes_reject_missing_required_and_nonfinite_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 17.201s
+
+OK

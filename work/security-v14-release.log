@@ -1,0 +1,9 @@
+{"total": 32, "unknown": 8, "affected_distributions": 0, "active_advisory_entries": 0, "passed": false}
+{"name": "altgraph", "version": "0.17.5", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "annotated-types", "version": "0.8.0", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "attrs", "version": "26.1.0", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "colorama", "version": "0.4.6", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "jsonschema", "version": "4.26.0", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "jsonschema-path", "version": "0.5.0", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "jsonschema-specifications", "version": "2025.9.1", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "lazy-object-proxy", "version": "1.13.0", "advisories": [], "error": "URLError", "http_status": null}

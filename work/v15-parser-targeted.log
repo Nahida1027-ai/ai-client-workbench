@@ -1,0 +1,17 @@
+E:\ai get client\tests\test_file_parsing.py:76: SyntaxWarning: invalid escape sequence '\u'
+  with patch.object(parsing,'run_worker',return_value=b'{"ok":false,"error":"\u6587\u4ef6\u7f16\u7801\u65e0\u6548"}'):
+test_environment_has_no_credentials_proxy_or_python_injection (tests.test_file_parsing.FileParsingTests.test_environment_has_no_credentials_proxy_or_python_injection) ... ok
+test_limits_reject_before_process_and_do_not_run_parser_in_parent (tests.test_file_parsing.FileParsingTests.test_limits_reject_before_process_and_do_not_run_parser_in_parent) ... ok
+test_permission_rechecked_after_parse_and_audit_scoped (tests.test_file_parsing.FileParsingTests.test_permission_rechecked_after_parse_and_audit_scoped) ... ok
+test_pipe_short_reads_and_writes_preserve_bytes (tests.test_file_parsing.FileParsingTests.test_pipe_short_reads_and_writes_preserve_bytes) ... ok
+test_real_large_unicode_and_special_filename_roundtrip (tests.test_file_parsing.FileParsingTests.test_real_large_unicode_and_special_filename_roundtrip) ... ok
+test_real_memory_and_cpu_job_limits (tests.test_file_parsing.FileParsingTests.test_real_memory_and_cpu_job_limits) ... ok
+test_real_timeout_output_flood_and_crash_are_bounded_and_reaped (tests.test_file_parsing.FileParsingTests.test_real_timeout_output_flood_and_crash_are_bounded_and_reaped) ... ok
+test_response_binding_and_error_allowlist (tests.test_file_parsing.FileParsingTests.test_response_binding_and_error_allowlist) ... ok
+test_two_concurrent_slots_and_release_after_invalid_response (tests.test_file_parsing.FileParsingTests.test_two_concurrent_slots_and_release_after_invalid_response) ... ok
+test_utf16_entities_and_multi_page_blank_pdf_rejected (tests.test_file_parsing.FileParsingTests.test_utf16_entities_and_multi_page_blank_pdf_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.545s
+
+OK

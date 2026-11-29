@@ -1,0 +1,4 @@
+pypdf==6.21.4
+pyotp==2.10.0
+qrcode==8.2
+colorama==0.4.6

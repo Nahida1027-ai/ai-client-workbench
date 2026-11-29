@@ -1,0 +1,239 @@
+Requirement already satisfied: pyinstaller==6.22.3 in e:\ai get client\.venv\lib\site-packages (from -r requirements-build.txt (line 1)) (6.22.3)
+Requirement already satisfied: openapi-spec-validator==0.9.0 in e:\ai get client\.venv\lib\site-packages (from -r requirements-build.txt (line 2)) (0.9.0)
+Requirement already satisfied: pypdf==6.21.4 in e:\ai get client\.venv\lib\site-packages (from -r requirements.txt (line 1)) (6.21.4)
+Requirement already satisfied: altgraph in e:\ai get client\.venv\lib\site-packages (from pyinstaller==6.22.3->-r requirements-build.txt (line 1)) (0.17.5)
+Requirement already satisfied: packaging>=22.0 in e:\ai get client\.venv\lib\site-packages (from pyinstaller==6.22.3->-r requirements-build.txt (line 1)) (26.3)
+Requirement already satisfied: pefile>=2022.5.30 in e:\ai get client\.venv\lib\site-packages (from pyinstaller==6.22.3->-r requirements-build.txt (line 1)) (2024.8.26)
+Requirement already satisfied: pyinstaller-hooks-contrib>=2026.7 in e:\ai get client\.venv\lib\site-packages (from pyinstaller==6.22.3->-r requirements-build.txt (line 1)) (2026.9)
+Requirement already satisfied: pywin32-ctypes>=0.2.1 in e:\ai get client\.venv\lib\site-packages (from pyinstaller==6.22.3->-r requirements-build.txt (line 1)) (0.2.3)
+Requirement already satisfied: setuptools>=42.0.0 in e:\ai get client\.venv\lib\site-packages (from pyinstaller==6.22.3->-r requirements-build.txt (line 1)) (84.2.1)
+Requirement already satisfied: jsonschema<5.0.0,>=4.26.0 in e:\ai get client\.venv\lib\site-packages (from openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (4.26.0)
+Requirement already satisfied: jsonschema-path<0.6.0,>=0.5.0 in e:\ai get client\.venv\lib\site-packages (from openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (0.5.0)
+Requirement already satisfied: lazy-object-proxy<2.0,>=1.7.1 in e:\ai get client\.venv\lib\site-packages (from openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (1.13.0)
+Requirement already satisfied: openapi-schema-validator<0.10.0,>=0.9.0 in e:\ai get client\.venv\lib\site-packages (from openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (0.9.0)
+Requirement already satisfied: pydantic<3.0.0,>=2.0.0 in e:\ai get client\.venv\lib\site-packages (from openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (2.14.2)
+Requirement already satisfied: pydantic-settings<3.0.0,>=2.0.0 in e:\ai get client\.venv\lib\site-packages (from openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (2.16.2)
+Requirement already satisfied: attrs>=22.2.0 in e:\ai get client\.venv\lib\site-packages (from jsonschema<5.0.0,>=4.26.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (26.1.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in e:\ai get client\.venv\lib\site-packages (from jsonschema<5.0.0,>=4.26.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in e:\ai get client\.venv\lib\site-packages (from jsonschema<5.0.0,>=4.26.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in e:\ai get client\.venv\lib\site-packages (from jsonschema<5.0.0,>=4.26.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (2026.9.1)
+Requirement already satisfied: PyYAML>=5.1 in e:\ai get client\.venv\lib\site-packages (from jsonschema-path<0.6.0,>=0.5.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (6.0.3)
+Requirement already satisfied: pathable<0.7.0,>=0.6.0 in e:\ai get client\.venv\lib\site-packages (from jsonschema-path<0.6.0,>=0.5.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (0.6.0)
+Requirement already satisfied: rfc3339-validator in e:\ai get client\.venv\lib\site-packages (from openapi-schema-validator<0.10.0,>=0.9.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (0.1.4)
+Requirement already satisfied: annotated-types>=0.6.0 in e:\ai get client\.venv\lib\site-packages (from pydantic<3.0.0,>=2.0.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.50.2 in e:\ai get client\.venv\lib\site-packages (from pydantic<3.0.0,>=2.0.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (2.50.2)
+Requirement already satisfied: typing-extensions>=4.16.0 in e:\ai get client\.venv\lib\site-packages (from pydantic<3.0.0,>=2.0.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.4 in e:\ai get client\.venv\lib\site-packages (from pydantic<3.0.0,>=2.0.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (0.4.4)
+Requirement already satisfied: python-dotenv>=1.2.2 in e:\ai get client\.venv\lib\site-packages (from pydantic-settings<3.0.0,>=2.0.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (1.2.4)
+Requirement already satisfied: six in e:\ai get client\.venv\lib\site-packages (from rfc3339-validator->openapi-schema-validator<0.10.0,>=0.9.0->openapi-spec-validator==0.9.0->-r requirements-build.txt (line 2)) (1.17.0)
+
+[notice] A new release of pip is available: 24.0 -> 26.2.2
+[notice] To update, run: E:\ai get client\.venv\Scripts\python.exe -m pip install --upgrade pip
+test_accepted_inflight_receipt_keeps_quota_without_recreating_deleted_conversation (test_advanced.AdvancedTests.test_accepted_inflight_receipt_keeps_quota_without_recreating_deleted_conversation) ... ok
+test_active_call_cannot_be_reconciled_as_unsent (test_advanced.AdvancedTests.test_active_call_cannot_be_reconciled_as_unsent) ... ok
+test_chunks_preserve_every_character_and_offsets (test_advanced.AdvancedTests.test_chunks_preserve_every_character_and_offsets) ... ok
+test_concurrent_dispatch_calls_connector_once (test_advanced.AdvancedTests.test_concurrent_dispatch_calls_connector_once) ... ok
+test_customer_association_evidence_acl_and_undo (test_advanced.AdvancedTests.test_customer_association_evidence_acl_and_undo) ... ok
+test_delivery_idempotency_and_quota (test_advanced.AdvancedTests.test_delivery_idempotency_and_quota) ... ok
+test_doc_delete_removes_history_and_encrypted_index (test_advanced.AdvancedTests.test_doc_delete_removes_history_and_encrypted_index) ... ok
+test_file_txt_docx_and_validation (test_advanced.AdvancedTests.test_file_txt_docx_and_validation) ... ok
+test_first_user_cannot_create_ownerless_workspace (test_advanced.AdvancedTests.test_first_user_cannot_create_ownerless_workspace) ... ok
+test_history_restore_creates_new_unpublished_version (test_advanced.AdvancedTests.test_history_restore_creates_new_unpublished_version) ... ok
+test_hybrid_search_filters_scope_and_stale_versions (test_advanced.AdvancedTests.test_hybrid_search_filters_scope_and_stale_versions) ... ok
+test_pdf_extract_real_text_and_reject_scan (test_advanced.AdvancedTests.test_pdf_extract_real_text_and_reject_scan) ... ok
+test_pending_evidence_cannot_grant_permission (test_advanced.AdvancedTests.test_pending_evidence_cannot_grant_permission) ... ok
+test_permission_without_application_namespace_is_not_valid (test_advanced.AdvancedTests.test_permission_without_application_namespace_is_not_valid) ... ok
+test_privacy_deletion_cannot_reset_used_platform_quota (test_advanced.AdvancedTests.test_privacy_deletion_cannot_reset_used_platform_quota) ... ok
+test_restart_marks_inflight_unknown (test_advanced.AdvancedTests.test_restart_marks_inflight_unknown) ... ok
+test_schema_v1_upgrade_preserves_existing_encrypted_record (test_advanced.AdvancedTests.test_schema_v1_upgrade_preserves_existing_encrypted_record) ... ok
+test_takeover_and_revoke_cancel_queued_job (test_advanced.AdvancedTests.test_takeover_and_revoke_cancel_queued_job) ... ok
+test_timeout_unknown_holds_quota_and_never_retries (test_advanced.AdvancedTests.test_timeout_unknown_holds_quota_and_never_retries) ... ok
+test_changing_mode_cancels_pending_automatic_jobs (test_autocare.AutoCareTests.test_changing_mode_cancels_pending_automatic_jobs) ... ok
+test_deleting_faq_also_removes_derived_shadow_records_and_drafts (test_autocare.AutoCareTests.test_deleting_faq_also_removes_derived_shadow_records_and_drafts) ... ok
+test_each_evaluation_is_idempotent (test_autocare.AutoCareTests.test_each_evaluation_is_idempotent) ... ok
+test_explicit_refusal_creates_suppression (test_autocare.AutoCareTests.test_explicit_refusal_creates_suppression) ... ok
+test_manual_shadow_samples_do_not_enable_automatic_mode (test_autocare.AutoCareTests.test_manual_shadow_samples_do_not_enable_automatic_mode) ... ok
+test_qualified_automatic_reply_still_uses_permission_and_delivery_gateway (test_autocare.AutoCareTests.test_qualified_automatic_reply_still_uses_permission_and_delivery_gateway) ... ok
+test_serious_review_disables_automatic_mode (test_autocare.AutoCareTests.test_serious_review_disables_automatic_mode) ... ok
+test_unknown_question_and_risky_request_transfer_to_human (test_autocare.AutoCareTests.test_unknown_question_and_risky_request_transfer_to_human) ... ok
+test_openapi_validates_and_covers_every_implemented_literal_route (test_contract.ContractTests.test_openapi_validates_and_covers_every_implemented_literal_route) ... ok
+test_writable_record_shapes_reject_missing_required_and_nonfinite_amount (test_contract.ContractTests.test_writable_record_shapes_reject_missing_required_and_nonfinite_amount) ... ok
+test_auto_failure_after_draft_then_after_queue_reuses_effect_and_unknown_is_never_resent (test_events.AutomaticEventTests.test_auto_failure_after_draft_then_after_queue_reuses_effect_and_unknown_is_never_resent) ... ok
+test_changed_evidence_and_revoked_replay_requester_are_cancelled (test_events.EventTests.test_changed_evidence_and_revoked_replay_requester_are_cancelled) ... ok
+test_concurrent_retry_has_single_winner (test_events.EventTests.test_concurrent_retry_has_single_winner) ... ok
+test_deletion_purges_event_history_and_legacy_unsupported_missing_targets_cannot_replay (test_events.EventTests.test_deletion_purges_event_history_and_legacy_unsupported_missing_targets_cannot_replay) ... ok
+test_failed_history_hides_payload_and_exception_and_retry_is_audited (test_events.EventTests.test_failed_history_hides_payload_and_exception_and_retry_is_audited) ... ok
+test_failure_after_committed_score_replays_exact_effect_once (test_events.EventTests.test_failure_after_committed_score_replays_exact_effect_once) ... ok
+test_http_requires_session_csrf_password_current_version_and_contract (test_events.EventTests.test_http_requires_session_csrf_password_current_version_and_contract) ... ok
+test_paging_binds_scope_filter_and_member (test_events.EventTests.test_paging_binds_scope_filter_and_member) ... ok
+test_scope_role_revocation_and_background_task_grant (test_events.EventTests.test_scope_role_revocation_and_background_task_grant) ... ok
+test_startup_recovery_and_restore_do_not_revive_old_failed_work (test_events.EventTests.test_startup_recovery_and_restore_do_not_revive_old_failed_work) ... ok
+test_async_import_and_analytics_and_contract_require_session (test_http.HttpSecurityTests.test_async_import_and_analytics_and_contract_require_session) ... ok
+test_auth_csrf_origin_and_dns_rebinding (test_http.HttpSecurityTests.test_auth_csrf_origin_and_dns_rebinding) ... ok
+test_client_cannot_modify_generated_lead_or_read_secret (test_http.HttpSecurityTests.test_client_cannot_modify_generated_lead_or_read_secret) ... ok
+test_export_protects_against_csv_formula_injection (test_http.HttpSecurityTests.test_export_protects_against_csv_formula_injection) ... ok
+test_first_run_requires_launch_key (test_http.HttpSecurityTests.test_first_run_requires_launch_key) ... ok
+test_logout_invalidates_session (test_http.HttpSecurityTests.test_logout_invalidates_session) ... ok
+test_server_paging_single_read_and_streamed_csv_scope_and_zero (test_http.HttpSecurityTests.test_server_paging_single_read_and_streamed_csv_scope_and_zero) ... ok
+test_static_assets_are_local_and_path_safe (test_http.HttpSecurityTests.test_static_assets_are_local_and_path_safe) ... ok
+test_stream_logout_is_incomplete_not_a_successful_partial_download (test_http.HttpSecurityTests.test_stream_logout_is_incomplete_not_a_successful_partial_download) ... ok
+test_ai_silence_is_unknown_and_latest_manual_evaluation_is_explicit (test_imports_analytics.ImportAnalyticsTests.test_ai_silence_is_unknown_and_latest_manual_evaluation_is_explicit) ... ok
+test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released (test_imports_analytics.ImportAnalyticsTests.test_checkpoint_failure_also_rolls_back_after_inner_savepoint_released) ... ok
+test_cohorts_mature_and_editing_crm_keeps_original_attribution (test_imports_analytics.ImportAnalyticsTests.test_cohorts_mature_and_editing_crm_keeps_original_attribution) ... ok
+test_csv_rejects_duplicate_headers_overflow_and_cross_account_mapping (test_imports_analytics.ImportAnalyticsTests.test_csv_rejects_duplicate_headers_overflow_and_cross_account_mapping) ... ok
+test_expired_staging_is_removed (test_imports_analytics.ImportAnalyticsTests.test_expired_staging_is_removed) ... ok
+test_interrupted_row_rolls_back_source_audit_index_and_checkpoint (test_imports_analytics.ImportAnalyticsTests.test_interrupted_row_rolls_back_source_audit_index_and_checkpoint) ... ok
+test_mapping_background_progress_and_duplicate_summary (test_imports_analytics.ImportAnalyticsTests.test_mapping_background_progress_and_duplicate_summary) ... ok
+test_missing_metrics_are_unknown_and_system_ack_is_not_first_response (test_imports_analytics.ImportAnalyticsTests.test_missing_metrics_are_unknown_and_system_ack_is_not_first_response) ... ok
+test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it (test_imports_analytics.ImportAnalyticsTests.test_privacy_delete_cancels_staged_copy_and_restore_does_not_resume_it) ... ok
+test_record_type_confusion_cannot_overwrite_source_as_customer (test_imports_analytics.ImportAnalyticsTests.test_record_type_confusion_cannot_overwrite_source_as_customer) ... ok
+test_replays_previously_committed_row_from_older_importer_without_double_count (test_imports_analytics.ImportAnalyticsTests.test_replays_previously_committed_row_from_older_importer_without_double_count) ... ok
+test_revoked_import_owner_pauses_and_new_authorized_owner_resumes (test_imports_analytics.ImportAnalyticsTests.test_revoked_import_owner_pauses_and_new_authorized_owner_resumes) ... ok
+test_audit_scope_and_restore_cannot_revive_old_contact_grant (test_privacy.PrivacyTests.test_audit_scope_and_restore_cannot_revive_old_contact_grant) ... ok
+test_default_search_cannot_match_hidden_contacts_but_explicit_owner_export_can (test_privacy.PrivacyTests.test_default_search_cannot_match_hidden_contacts_but_explicit_owner_export_can) ... ok
+test_disabled_member_can_be_reactivated_without_reviving_old_sessions (test_privacy.PrivacyTests.test_disabled_member_can_be_reactivated_without_reviving_old_sessions) ... ok
+test_edit_preserves_hidden_values_and_contact_changes_require_explicit_mode (test_privacy.PrivacyTests.test_edit_preserves_hidden_values_and_contact_changes_require_explicit_mode) ... ok
+test_knowledge_role_cannot_read_customer_and_audit_history_stays_redacted (test_privacy.PrivacyTests.test_knowledge_role_cannot_read_customer_and_audit_history_stays_redacted) ... ok
+test_masked_draft_text_cannot_be_silently_approved_for_delivery (test_privacy.PrivacyTests.test_masked_draft_text_cannot_be_silently_approved_for_delivery) ... ok
+test_member_creation_cannot_bypass_owner_reauthentication_with_a_new_owner (test_privacy.PrivacyTests.test_member_creation_cannot_bypass_owner_reauthentication_with_a_new_owner) ... ok
+test_model_input_minimises_contacts_and_public_approved_hotline_is_retained (test_privacy.PrivacyTests.test_model_input_minimises_contacts_and_public_approved_hotline_is_retained) ... ok
+test_normal_crud_paging_and_exports_do_not_contain_original_contact (test_privacy.PrivacyTests.test_normal_crud_paging_and_exports_do_not_contain_original_contact) ... ok
+test_reveal_requires_grant_reauthentication_purpose_scope_and_live_permission (test_privacy.PrivacyTests.test_reveal_requires_grant_reauthentication_purpose_scope_and_live_permission) ... ok
+test_sensitive_reauthentication_is_rate_limited_and_non_text_password_is_rejected (test_privacy.PrivacyTests.test_sensitive_reauthentication_is_rate_limited_and_non_text_password_is_rejected) ... ok
+test_backup_restores_matching_index_key_and_auditor_cannot_search_plaintext (test_query.QueryTests.test_backup_restores_matching_index_key_and_auditor_cannot_search_plaintext) ... ok
+test_chinese_substring_normalization_multiple_terms_and_exact_verification (test_query.QueryTests.test_chinese_substring_normalization_multiple_terms_and_exact_verification) ... ok
+test_cursor_cannot_be_tampered_reused_across_account_query_user_or_revocation (test_query.QueryTests.test_cursor_cannot_be_tampered_reused_across_account_query_user_or_revocation) ... ok
+test_dashboard_counts_include_all_scoped_rows_and_missing_index_fallback (test_query.QueryTests.test_dashboard_counts_include_all_scoped_rows_and_missing_index_fallback) ... ok
+test_index_has_no_plaintext_and_is_account_keyed_and_removed_on_delete (test_query.QueryTests.test_index_has_no_plaintext_and_is_account_keyed_and_removed_on_delete) ... ok
+test_legacy_index_backfill_is_visible_and_dual_account_scope_precedes_total (test_query.QueryTests.test_legacy_index_backfill_is_visible_and_dual_account_scope_precedes_total) ... ok
+test_paging_has_exact_total_and_stable_tie_break_without_duplicates (test_query.QueryTests.test_paging_has_exact_total_and_stable_tie_break_without_duplicates) ... ok
+test_queue_pagination_and_full_internal_iteration (test_query.QueryTests.test_queue_pagination_and_full_internal_iteration) ... ok
+test_embedding_validation_budget_and_fallback (test_restore_models.RestoreModelTests.test_embedding_validation_budget_and_fallback) ... ok
+test_maintenance_drains_requests_and_blocks_new_work (test_restore_models.RestoreModelTests.test_maintenance_drains_requests_and_blocks_new_work) ... ok
+test_rerank_uses_provider_indices_and_rejects_duplicates (test_restore_models.RestoreModelTests.test_rerank_uses_provider_indices_and_rejects_duplicates) ... ok
+test_restore_rejects_wrong_password_path_and_corrupt_backup (test_restore_models.RestoreModelTests.test_restore_rejects_wrong_password_path_and_corrupt_backup) ... ok
+test_restore_replays_deletion_and_keeps_current_users_and_counters (test_restore_models.RestoreModelTests.test_restore_replays_deletion_and_keeps_current_users_and_counters) ... ok
+test_restore_stops_when_deletion_ledger_is_damaged (test_restore_models.RestoreModelTests.test_restore_stops_when_deletion_ledger_is_damaged) ... ok
+test_semantic_failure_is_explicitly_degraded_to_local_search (test_restore_models.RestoreModelTests.test_semantic_failure_is_explicitly_degraded_to_local_search) ... ok
+test_semantic_retrieval_recalls_nonlexical_query_with_valid_vectors (test_restore_models.RestoreModelTests.test_semantic_retrieval_recalls_nonlexical_query_with_valid_vectors) ... ok
+test_transaction_checks_prevent_dangling_or_cross_account_references (test_restore_models.RestoreModelTests.test_transaction_checks_prevent_dangling_or_cross_account_references) ... ok
+test_qualified_system_reply_runs_without_owner_and_uses_scoped_system_requester (test_system_tasks.SystemAutomaticReplyTests.test_qualified_system_reply_runs_without_owner_and_uses_scoped_system_requester) ... ok
+test_revoked_automatic_submitter_cannot_execute_an_existing_job (test_system_tasks.SystemAutomaticReplyTests.test_revoked_automatic_submitter_cannot_execute_an_existing_job) ... ok
+test_actor_cannot_be_modified_cloned_reused_for_another_record_or_escalated (test_system_tasks.SystemTaskTests.test_actor_cannot_be_modified_cloned_reused_for_another_record_or_escalated) ... ok
+test_background_scoring_has_no_owner_dependency_and_audits_distinct_identity (test_system_tasks.SystemTaskTests.test_background_scoring_has_no_owner_dependency_and_audits_distinct_identity) ... ok
+test_conversation_actor_cannot_review_or_send_manual_drafts_and_optout_is_scoped (test_system_tasks.SystemTaskTests.test_conversation_actor_cannot_review_or_send_manual_drafts_and_optout_is_scoped) ... ok
+test_http_task_control_requires_owner_password_and_current_revision (test_system_tasks.SystemTaskTests.test_http_task_control_requires_owner_password_and_current_revision) ... ok
+test_import_system_is_delegated_and_cannot_create_arbitrary_sources (test_system_tasks.SystemTaskTests.test_import_system_is_delegated_and_cannot_create_arbitrary_sources) ... ok
+test_index_backfill_never_processes_an_account_with_revoked_task (test_system_tasks.SystemTaskTests.test_index_backfill_never_processes_an_account_with_revoked_task) ... ok
+test_restore_keeps_current_revocation_and_invalidates_memory_identities (test_system_tasks.SystemTaskTests.test_restore_keeps_current_revocation_and_invalidates_memory_identities) ... ok
+test_retention_is_account_scoped_and_preserves_converted_customers_even_after_rejection (test_system_tasks.SystemTaskTests.test_retention_is_account_scoped_and_preserves_converted_customers_even_after_rejection) ... ok
+test_revocation_pauses_only_that_account_and_reenable_resumes_once (test_system_tasks.SystemTaskTests.test_revocation_pauses_only_that_account_and_reenable_resumes_once) ... ok
+test_revoked_human_submitter_cannot_be_sent_by_system_or_owner (test_system_tasks.SystemTaskTests.test_revoked_human_submitter_cannot_be_sent_by_system_or_owner) ... ok
+test_task_revocation_after_reservation_cancels_without_network_and_releases_quota (test_system_tasks.SystemTaskTests.test_task_revocation_after_reservation_cancels_without_network_and_releases_quota) ... ok
+test_account_acl_on_reads_writes_actions (test_workflows.WorkflowTests.test_account_acl_on_reads_writes_actions) ... ok
+test_csv_validation_preview_import_dedup (test_workflows.WorkflowTests.test_csv_validation_preview_import_dedup) ... ok
+test_delete_source_cascades_and_backup_integrity (test_workflows.WorkflowTests.test_delete_source_cascades_and_backup_integrity) ... ok
+test_dpapi_and_password (test_workflows.WorkflowTests.test_dpapi_and_password) ... ok
+test_encrypted_payload_at_rest (test_workflows.WorkflowTests.test_encrypted_payload_at_rest) ... ok
+test_evidence_from_model_must_exist (test_workflows.WorkflowTests.test_evidence_from_model_must_exist) ... ok
+test_expired_knowledge_not_publishable (test_workflows.WorkflowTests.test_expired_knowledge_not_publishable) ... ok
+test_high_score_does_not_grant_contact (test_workflows.WorkflowTests.test_high_score_does_not_grant_contact) ... ok
+test_knowledge_publish_and_isolation (test_workflows.WorkflowTests.test_knowledge_publish_and_isolation) ... ok
+test_negation_unknown_time_and_noise (test_workflows.WorkflowTests.test_negation_unknown_time_and_noise) ... ok
+test_oauth_state_and_redirect_are_validated (test_workflows.WorkflowTests.test_oauth_state_and_redirect_are_validated) ... ok
+test_optimistic_concurrency (test_workflows.WorkflowTests.test_optimistic_concurrency) ... ok
+test_readonly_and_special_roles (test_workflows.WorkflowTests.test_readonly_and_special_roles) ... ok
+test_reanalysis_preserves_review_and_crm (test_workflows.WorkflowTests.test_reanalysis_preserves_review_and_crm) ... ok
+test_retention_preserves_confirmed_but_removes_expired_unreviewed (test_workflows.WorkflowTests.test_retention_preserves_confirmed_but_removes_expired_unreviewed) ... ok
+test_rules_idempotent_internal_only (test_workflows.WorkflowTests.test_rules_idempotent_internal_only) ... ok
+test_settings_cannot_enable_unimplemented_sender (test_workflows.WorkflowTests.test_settings_cannot_enable_unimplemented_sender) ... ok
+test_source_dedup_and_one_lead (test_workflows.WorkflowTests.test_source_dedup_and_one_lead) ... ok
+test_takeover_invalidates_old_draft_and_suppression (test_workflows.WorkflowTests.test_takeover_invalidates_old_draft_and_suppression) ... ok
+
+----------------------------------------------------------------------
+Ran 120 tests in 139.907s
+
+OK
+252 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+252 INFO: Python: 3.12.2
+280 INFO: Platform: Windows-11-10.0.26200-SP0
+280 INFO: Python environment: E:\ai get client\.venv
+281 INFO: wrote work\AIClientWorkbench.spec
+290 INFO: Module search paths (PYTHONPATH):
+['E:\\ai get client',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\legion\\AppData\\Local\\Programs\\Python\\Python312',
+ 'E:\\ai get client\\.venv',
+ 'E:\\ai get client\\.venv\\Lib\\site-packages',
+ 'E:\\ai get client']
+984 INFO: Appending 'datas' from .spec
+985 INFO: checking Analysis
+1003 INFO: Building because _input_datas changed
+1003 INFO: Looking for Python shared library...
+1003 INFO: Using Python shared library: C:\Users\legion\AppData\Local\Programs\Python\Python312\python312.dll
+1003 INFO: Running Analysis Analysis-00.toc
+1003 INFO: Target bytecode optimization level: 0
+1003 INFO: Initializing module dependency graph...
+1007 INFO: Initializing module graph hook caches...
+1028 INFO: Analyzing modules for base_library.zip ...
+3280 INFO: Processing standard module hook 'hook-encodings.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4158 INFO: Processing standard module hook 'hook-math.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4672 INFO: Processing standard module hook 'hook-pickle.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5546 INFO: Processing standard module hook 'hook-heapq.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5923 INFO: Caching module dependency graph...
+5952 INFO: Analyzing E:\ai get client\launcher.py
+5986 INFO: Processing standard module hook 'hook-webbrowser.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6006 INFO: Processing standard module hook 'hook-sqlite3.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6840 INFO: Processing standard module hook 'hook-platform.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6859 INFO: Processing standard module hook 'hook-_ctypes.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7166 INFO: Processing standard module hook 'hook-xml.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7188 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7263 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+7267 INFO: SetuptoolsInfo: initializing cached setuptools info...
+8538 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9379 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10055 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+10058 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+10637 INFO: Processing standard module hook 'hook-_tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10665 INFO: Processing module hooks (post-graph stage)...
+10682 INFO: Processing standard module hook 'hook-_tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10689 INFO: Performing binary vs. data reclassification (933 entries)
+11279 INFO: Looking for ctypes DLLs
+11284 INFO: Analyzing run-time hooks ...
+11284 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+11287 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+11288 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+11290 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'E:\\ai get client\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+11306 INFO: Creating base_library.zip...
+11321 INFO: Looking for dynamic libraries
+11946 INFO: Extra DLL search directories (AddDllDirectory): []
+11947 INFO: Extra DLL search directories (PATH): []
+12787 INFO: Warnings written to E:\ai get client\work\build\AIClientWorkbench\warn-AIClientWorkbench.txt
+12819 INFO: Graph cross-reference written to E:\ai get client\work\build\AIClientWorkbench\xref-AIClientWorkbench.html
+12861 INFO: checking PYZ
+12870 INFO: Building because toc changed
+12870 INFO: Building PYZ (ZlibArchive) E:\ai get client\work\build\AIClientWorkbench\PYZ-00.pyz
+13154 INFO: Building PYZ (ZlibArchive) E:\ai get client\work\build\AIClientWorkbench\PYZ-00.pyz completed successfully.
+13169 INFO: checking PKG
+13196 INFO: Building because toc changed
+13196 INFO: Building PKG (CArchive) AIClientWorkbench.pkg
+16996 INFO: Building PKG (CArchive) AIClientWorkbench.pkg completed successfully.
+17008 INFO: Bootloader E:\ai get client\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+17008 INFO: checking EXE
+17037 INFO: Building because toc changed
+17037 INFO: Building EXE from EXE-00.toc
+17038 INFO: Copying bootloader EXE to E:\ai get client\outputs\AIClientWorkbench.exe
+17075 INFO: Copying icon to EXE
+17133 INFO: Copying 0 resources to EXE
+17133 INFO: Embedding manifest in EXE
+17192 INFO: Appending PKG archive to EXE
+17289 INFO: Fixing EXE headers
+17520 INFO: Building EXE from EXE-00.toc completed successfully.
+17531 INFO: Build complete! The results are available in: E:\ai get client\outputs
+
+Algorithm : SHA256
+Hash      : EAA6C92E648BE020EF61CEEFDFEBA1FB6FDB69DCCBA37C364C42BD36C7426F82
+Path      : E:\ai get client\outputs\AIClientWorkbench.exe
+

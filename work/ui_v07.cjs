@@ -1,0 +1,21 @@
+const {chromium}=require('C:/Users/legion/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs=require('fs'),path=require('path'),assert=require('assert');
+(async()=>{
+ const ready=JSON.parse(fs.readFileSync(path.join(__dirname,process.env.READY_FILE||'v07-dev-ready.json'),'utf8'));
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ const p=await browser.newPage({viewport:{width:1440,height:1050}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await require('./ui_mfa.cjs').login(p,ready);await p.waitForSelector('.cards');
+ const account=await p.evaluate(async()=>{const a=await api('records/account',{record:{name:'后台权限独立验收-'+Date.now(),platform:'B站',business_line:'软件'}});accounts=await api('records/account');scope=a.id;shell();await loadView();return a;});
+ const toggle=async()=>{await p.locator('[data-nav=settings]').click();await p.locator('[data-action=system_tasks]').click();await p.locator('[name=task_account]').selectOption(account.id);await p.locator('[data-task="source.analyze"]').click();await p.locator('[name=password]').fill('ui-testing-password-2026');await p.locator('#edit-form button[type=submit]').click();await p.locator('#dialog').waitFor({state:'hidden'});};
+ await toggle();let grants=await p.evaluate(id=>api('system-tasks?account_id='+id),account.id);assert.equal(grants.find(t=>t.task==='source.analyze').enabled,false);
+ const author='系统权限界面合成-'+Date.now();await p.locator('[data-nav=source]').click();await p.locator('[data-action=new]').click();await p.locator('[name=account_id]').selectOption(account.id);await p.locator('[name=author_name]').fill(author);await p.locator('[name=author_id]').fill('ui-system-'+Date.now());await p.locator('[name=source_type]').selectOption('主动咨询记录');await p.locator('[name=content_text]').fill('需要了解软件安装方式和服务范围');await p.locator('[name=collection_basis]').fill('本地纯合成权限测试资料');await p.locator('#edit-form button[type=submit]').click();await p.locator('#dialog').waitFor({state:'hidden'});
+ const source=await p.evaluate(async author=>(await api('records/source')).find(s=>s.author_name===author),author);
+ await p.waitForTimeout(2600);assert.equal(await p.evaluate(async id=>(await api('records/lead')).filter(l=>l.source_id===id).length,source.id),0);
+ await toggle();let scored=false;for(let attempt=0;attempt<150;attempt++){scored=await p.evaluate(async id=>(await api('records/lead')).filter(l=>l.source_id===id).length===1,source.id);if(scored)break;await p.waitForTimeout(100);}assert(scored);
+ const logs=await p.evaluate(()=>api('audit'));assert(logs.some(l=>l.action==='lead.analyzed'&&l.actor_type==='system_task'&&l.actor_id==='system:source.analyze'&&l.account_id===account.id));
+ await p.locator('[data-action=system_tasks]').click();await p.locator('[data-task="source.analyze"]').waitFor();await p.screenshot({path:path.join(__dirname,'ui-v07-system-tasks.png')});
+ await p.locator('#dialog [data-close]').click();await p.locator('[data-nav=audit]').click();
+ await p.locator('th').filter({hasText:'身份类型'}).waitFor();const systemRow=p.locator('tbody tr').filter({hasText:'lead.analyzed'}).filter({hasText:'system:source.analyze'}).first();await systemRow.waitFor();assert((await systemRow.innerText()).includes('后台任务'));
+ await p.screenshot({path:path.join(__dirname,'ui-v07-audit.png')});
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({tasks:'owner password, account-scoped pause/resume',workflow:'pause score → ingest → no lead → resume → exactly one scored lead',audit:'distinct system task actor, type and fixed identity visible',errors}));await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,13 @@
+{
+  "version": "0.16.0",
+  "source_sha256": "0b9fe717e774d1d8a7de8eb189d814322de852350543682337c1f9f838ffab7f",
+  "mode": "exe",
+  "exe_sha256": "F66C3B7C8531CEED948E4A3BE74000474E8D2F79AF981F7EF2B882868C831D37",
+  "registered": true,
+  "completed": true,
+  "removed": true,
+  "changed_trigger_detected": true,
+  "state": "REGISTERED",
+  "bytes": 397312,
+  "source_unchanged": true
+}

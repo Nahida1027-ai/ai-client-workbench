@@ -1,0 +1,1 @@
+{"policy":"draft -> publish -> immutable v2 -> v1 restored only to draft; stale write rejected","preview":"masked output; input changes clear result; delayed response cannot cross accounts","history":"12 persisted evaluations paginated through the real UI","operator":"one authorized account; read-only config and working preview","errors":[]}

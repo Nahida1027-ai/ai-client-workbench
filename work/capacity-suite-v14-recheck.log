@@ -1,0 +1,9 @@
+{"stage": "import", "status": "running"}
+{"name": "import", "passed": true, "reused": false, "seconds": 33.985}
+{"stage": "baseline", "status": "running"}
+{"name": "baseline", "passed": true, "reused": false, "seconds": 6.407}
+{"stage": "search", "status": "running"}
+{"name": "search", "passed": true, "reused": false, "seconds": 5.531}
+{"stage": "export", "status": "running"}
+{"name": "export", "passed": true, "reused": false, "seconds": 84.594}
+{"stage": "recovery", "status": "running"}

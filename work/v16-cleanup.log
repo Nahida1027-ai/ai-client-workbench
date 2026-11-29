@@ -1,0 +1,6 @@
+test_account_cleanup_removes_policy_and_history_even_after_old_backup_restore (tests.test_scoring_http.ScoringHTTPTests.test_account_cleanup_removes_policy_and_history_even_after_old_backup_restore) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.512s
+
+OK

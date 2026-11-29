@@ -1,0 +1,1 @@
+{"version": "0.13.0", "source_sha256": "61a5e435a5a5184354b643db217046d3f37d0af5691219e3425e9398f950a221", "rows": 1000, "created": 1000, "preview_seconds": 0.035, "queued_ingestion_seconds": 49.971, "worker_cycles": 10, "scope": "单机合成资料；实际2秒后台调度，包含每轮最多20条规则分析；不包含1000条全部评分完成，不是十万条容量验收"}

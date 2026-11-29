@@ -1,0 +1,34 @@
+test_refresh_requires_complete_owner_session_password_and_current_factor (tests.test_douyin_oauth.DouyinOAuthHTTPTests.test_refresh_requires_complete_owner_session_password_and_current_factor) ... ok
+test_audit_failure_rolls_back_account_and_credentials (tests.test_douyin_oauth.DouyinOAuthTests.test_audit_failure_rolls_back_account_and_credentials) ... ok
+test_exchange_is_single_use_and_saves_only_requested_scopes_and_credentials (tests.test_douyin_oauth.DouyinOAuthTests.test_exchange_is_single_use_and_saves_only_requested_scopes_and_credentials) ... ok
+test_inflight_refresh_does_not_resurrect_a_disconnected_account (tests.test_douyin_oauth.DouyinOAuthTests.test_inflight_refresh_does_not_resurrect_a_disconnected_account) ... ok
+test_invalid_provider_identity_and_expired_legacy_grant_fail_without_writing (tests.test_douyin_oauth.DouyinOAuthTests.test_invalid_provider_identity_and_expired_legacy_grant_fail_without_writing) ... ok
+test_newer_authorization_request_survives_late_previous_exchange (tests.test_douyin_oauth.DouyinOAuthTests.test_newer_authorization_request_survives_late_previous_exchange) ... ok
+test_refresh_uses_form_and_never_extends_the_renewal_deadline_or_scopes (tests.test_douyin_oauth.DouyinOAuthTests.test_refresh_uses_form_and_never_extends_the_renewal_deadline_or_scopes) ... ok
+test_same_app_identity_cannot_bind_two_local_accounts (tests.test_douyin_oauth.DouyinOAuthTests.test_same_app_identity_cannot_bind_two_local_accounts) ... ok
+test_account_acl_on_reads_writes_actions (tests.test_workflows.WorkflowTests.test_account_acl_on_reads_writes_actions) ... ok
+test_csv_validation_preview_import_dedup (tests.test_workflows.WorkflowTests.test_csv_validation_preview_import_dedup) ... ok
+test_delete_source_cascades_and_backup_integrity (tests.test_workflows.WorkflowTests.test_delete_source_cascades_and_backup_integrity) ... ok
+test_dpapi_and_password (tests.test_workflows.WorkflowTests.test_dpapi_and_password) ... ok
+test_encrypted_payload_at_rest (tests.test_workflows.WorkflowTests.test_encrypted_payload_at_rest) ... ok
+test_evidence_from_model_must_exist (tests.test_workflows.WorkflowTests.test_evidence_from_model_must_exist) ... ok
+test_expired_knowledge_not_publishable (tests.test_workflows.WorkflowTests.test_expired_knowledge_not_publishable) ... ok
+test_high_score_does_not_grant_contact (tests.test_workflows.WorkflowTests.test_high_score_does_not_grant_contact) ... ok
+test_knowledge_publish_and_isolation (tests.test_workflows.WorkflowTests.test_knowledge_publish_and_isolation) ... ok
+test_negation_unknown_time_and_noise (tests.test_workflows.WorkflowTests.test_negation_unknown_time_and_noise) ... ok
+test_oauth_state_and_redirect_are_validated (tests.test_workflows.WorkflowTests.test_oauth_state_and_redirect_are_validated) ... ok
+test_optimistic_concurrency (tests.test_workflows.WorkflowTests.test_optimistic_concurrency) ... ok
+test_readonly_and_special_roles (tests.test_workflows.WorkflowTests.test_readonly_and_special_roles) ... ok
+test_reanalysis_preserves_review_and_crm (tests.test_workflows.WorkflowTests.test_reanalysis_preserves_review_and_crm) ... ok
+test_retention_preserves_confirmed_but_removes_expired_unreviewed (tests.test_workflows.WorkflowTests.test_retention_preserves_confirmed_but_removes_expired_unreviewed) ... ok
+test_rules_idempotent_internal_only (tests.test_workflows.WorkflowTests.test_rules_idempotent_internal_only) ... ok
+test_settings_cannot_enable_unimplemented_sender (tests.test_workflows.WorkflowTests.test_settings_cannot_enable_unimplemented_sender) ... ok
+test_source_dedup_and_one_lead (tests.test_workflows.WorkflowTests.test_source_dedup_and_one_lead) ... ok
+test_takeover_invalidates_old_draft_and_suppression (tests.test_workflows.WorkflowTests.test_takeover_invalidates_old_draft_and_suppression) ... ok
+test_openapi_validates_and_covers_every_implemented_literal_route (tests.test_contract.ContractTests.test_openapi_validates_and_covers_every_implemented_literal_route) ... ok
+test_writable_record_shapes_reject_missing_required_and_nonfinite_amount (tests.test_contract.ContractTests.test_writable_record_shapes_reject_missing_required_and_nonfinite_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 16.565s
+
+OK

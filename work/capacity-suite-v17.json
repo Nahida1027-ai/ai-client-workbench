@@ -1,0 +1,43 @@
+{
+  "version": "0.17.0",
+  "source_sha256": "b1a930bf25ea54794a9888ce05d52cd0b5668834aca73d2bc55ca9b5fcb66c6a",
+  "passed": true,
+  "stages": [
+    {
+      "name": "import",
+      "passed": true,
+      "reused": false,
+      "seconds": 35.157
+    },
+    {
+      "name": "baseline",
+      "passed": true,
+      "reused": false,
+      "seconds": 5.703
+    },
+    {
+      "name": "search",
+      "passed": true,
+      "reused": false,
+      "seconds": 5.297
+    },
+    {
+      "name": "export",
+      "passed": true,
+      "reused": false,
+      "seconds": 89.468
+    },
+    {
+      "name": "recovery",
+      "passed": true,
+      "reused": false,
+      "seconds": 288.047
+    },
+    {
+      "name": "recovery_counts",
+      "passed": true,
+      "reused": true,
+      "seconds": 0.032
+    }
+  ]
+}

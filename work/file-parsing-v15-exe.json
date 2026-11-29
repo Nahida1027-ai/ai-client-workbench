@@ -1,0 +1,15 @@
+{
+  "version": "0.15.0",
+  "source_sha256": "e217630b0238596373f966d508d43d5f375be976e7de096ba4b0f953bae9f543",
+  "exe_sha256": "9C4D0219178115CD61B1BCA9A05DC2D65CDCE6751788DEDB58D8C844BCDC583E",
+  "scope": "Preflight of actual frozen worker from source parent in frozen-launch mode; not complete EXE UI acceptance.",
+  "formats": [
+    "txt",
+    "md",
+    "docx",
+    "pdf"
+  ],
+  "large_roundtrip_characters": 179999,
+  "multi_page_blank_rejected": true,
+  "passed": true
+}

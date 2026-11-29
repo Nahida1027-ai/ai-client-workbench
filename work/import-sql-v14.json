@@ -1,0 +1,306 @@
+{
+  "source_sha256": "716abaa671d44a9e244b81ac55f9685db5ad697801b085a3efd9a109a0f8f9bc",
+  "seconds": 1.1674882999977854,
+  "sql": [
+    {
+      "statement": "<commit>",
+      "count": 425,
+      "seconds": 0.41927
+    },
+    {
+      "statement": "SELECT 1 FROM records WHERE id=? AND kind='account'",
+      "count": 563,
+      "seconds": 0.05114
+    },
+    {
+      "statement": "INSERT INTO events VALUES (?,?,?,?,?,?)",
+      "count": 120,
+      "seconds": 0.0314
+    },
+    {
+      "statement": "BEGIN IMMEDIATE",
+      "count": 101,
+      "seconds": 0.02172
+    },
+    {
+      "statement": "SELECT status,lease,owner_id,account_id FROM import_jobs WHERE id=?",
+      "count": 100,
+      "seconds": 0.01785
+    },
+    {
+      "statement": "SELECT * FROM records WHERE id=?",
+      "count": 300,
+      "seconds": 0.01642
+    },
+    {
+      "statement": "INSERT INTO dedup VALUES (?,?)",
+      "count": 120,
+      "seconds": 0.01386
+    },
+    {
+      "statement": "SELECT enabled,revision FROM system_grants WHERE account_id=? AND task=?",
+      "count": 685,
+      "seconds": 0.01143
+    },
+    {
+      "statement": "SELECT kind,account_id FROM records WHERE id=?",
+      "count": 140,
+      "seconds": 0.00993
+    },
+    {
+      "statement": "INSERT INTO audit(time,actor,action,target,detail,account_id,actor_id,actor_type) VALUES (?,?,?,?,?,?,?,?)",
+      "count": 120,
+      "seconds": 0.00863
+    },
+    {
+      "statement": "INSERT INTO blind_search(rowid,terms) VALUES (?,?)",
+      "count": 120,
+      "seconds": 0.0085
+    },
+    {
+      "statement": "SELECT requested_by FROM event_retries WHERE event_id=? ORDER BY rowid DESC LIMIT 1",
+      "count": 20,
+      "seconds": 0.00833
+    },
+    {
+      "statement": "SELECT value FROM settings WHERE key=?",
+      "count": 23,
+      "seconds": 0.00818
+    },
+    {
+      "statement": "UPDATE events SET status=? WHERE id=?",
+      "count": 20,
+      "seconds": 0.00811
+    },
+    {
+      "statement": "SELECT aggregate_id,status FROM events WHERE id=?",
+      "count": 20,
+      "seconds": 0.00772
+    },
+    {
+      "statement": "SELECT * FROM events WHERE id=? AND status='PENDING'",
+      "count": 20,
+      "seconds": 0.00755
+    },
+    {
+      "statement": "INSERT OR REPLACE INTO records VALUES (?,?,?,?,?,?,?)",
+      "count": 120,
+      "seconds": 0.00661
+    },
+    {
+      "statement": "RELEASE import_row",
+      "count": 100,
+      "seconds": 0.00584
+    },
+    {
+      "statement": "INSERT INTO record_index(record_id,version,secondary_account_id,status_tag,grade_tag,due_at) VALUES (?,?,?,?,?,?)",
+      "count": 120,
+      "seconds": 0.00455
+    },
+    {
+      "statement": "UPDATE import_jobs SET cursor=?,summary=?,version=version+1,updated_at=? WHERE id=? AND lease=? AND status='RUNNING'",
+      "count": 100,
+      "seconds": 0.00303
+    },
+    {
+      "statement": "SELECT rowid FROM record_index WHERE record_id=?",
+      "count": 120,
+      "seconds": 0.00284
+    },
+    {
+      "statement": "PRAGMA foreign_keys=ON",
+      "count": 425,
+      "seconds": 0.00277
+    },
+    {
+      "statement": "SELECT record_id FROM dedup WHERE key=?",
+      "count": 140,
+      "seconds": 0.00205
+    },
+    {
+      "statement": "UPDATE record_index SET search_version=1 WHERE rowid=?",
+      "count": 120,
+      "seconds": 0.00149
+    },
+    {
+      "statement": "SELECT role,accounts,active FROM users WHERE id=?",
+      "count": 400,
+      "seconds": 0.0013
+    },
+    {
+      "statement": "UPDATE record_index SET owner_id=?,owner_revision=? WHERE rowid=?",
+      "count": 120,
+      "seconds": 0.00113
+    },
+    {
+      "statement": "SELECT 1 FROM records LIMIT 1",
+      "count": 2,
+      "seconds": 0.00108
+    },
+    {
+      "statement": "PRAGMA trusted_schema=OFF",
+      "count": 425,
+      "seconds": 0.00107
+    },
+    {
+      "statement": "SELECT account_id,owner_id FROM import_jobs WHERE id=?",
+      "count": 400,
+      "seconds": 0.0008
+    },
+    {
+      "statement": "SELECT kind FROM records WHERE id=?",
+      "count": 120,
+      "seconds": 0.00079
+    },
+    {
+      "statement": "SELECT * FROM records WHERE kind=? AND account_id IN (?) ORDER BY updated_at DESC,id DESC",
+      "count": 2,
+      "seconds": 0.00069
+    },
+    {
+      "statement": "SELECT * FROM event_meta WHERE event_id=?",
+      "count": 20,
+      "seconds": 0.00058
+    },
+    {
+      "statement": "UPDATE events SET status='PROCESSING' WHERE id=?",
+      "count": 20,
+      "seconds": 0.00053
+    },
+    {
+      "statement": "SELECT r.* FROM records r INDEXED BY ix_records_readiness WHERE NOT EXISTS (SELECT 1 FROM record_index ready INDEXED BY ix_index_readiness WHERE ready.record_id=r.id AND ready.version=r.version AND ready.search_version=1) AND (r.account_id=? OR (r.kind='account' AND r.id=?)) LIMIT ?",
+      "count": 1,
+      "seconds": 0.00053
+    },
+    {
+      "statement": "INSERT OR REPLACE INTO event_meta VALUES (?,?,?,?,?,?,?)",
+      "count": 20,
+      "seconds": 0.00044
+    },
+    {
+      "statement": "SELECT * FROM import_jobs WHERE status IN ('PREVIEW','PAUSED') AND updated_at<?",
+      "count": 1,
+      "seconds": 0.00042
+    },
+    {
+      "statement": "SELECT * FROM import_jobs WHERE status='QUEUED' OR (status='RUNNING' AND lease_until<?) ORDER BY created_at LIMIT 1",
+      "count": 1,
+      "seconds": 0.00039
+    },
+    {
+      "statement": "SELECT id FROM events WHERE status='PENDING' ORDER BY created_at,id LIMIT ?",
+      "count": 1,
+      "seconds": 0.00038
+    },
+    {
+      "statement": "DELETE FROM audit WHERE time<?",
+      "count": 1,
+      "seconds": 0.00038
+    },
+    {
+      "statement": "SELECT id,account_id FROM delivery_jobs WHERE status='QUEUED' ORDER BY created_at LIMIT 20",
+      "count": 1,
+      "seconds": 0.00038
+    },
+    {
+      "statement": "SELECT key,value FROM settings WHERE key IN ('backup_plan','backup_runtime')",
+      "count": 1,
+      "seconds": 0.00037
+    },
+    {
+      "statement": "SELECT id FROM records WHERE kind='account' ORDER BY id",
+      "count": 1,
+      "seconds": 0.00036
+    },
+    {
+      "statement": "SELECT * FROM import_jobs WHERE id=?",
+      "count": 1,
+      "seconds": 0.00036
+    },
+    {
+      "statement": "SELECT cursor,status FROM import_jobs WHERE id=?",
+      "count": 100,
+      "seconds": 0.00036
+    },
+    {
+      "statement": "SELECT file,options FROM import_payloads WHERE job_id=?",
+      "count": 1,
+      "seconds": 0.00036
+    },
+    {
+      "statement": "INSERT OR REPLACE INTO settings VALUES (?,?)",
+      "count": 1,
+      "seconds": 0.00035
+    },
+    {
+      "statement": "SELECT 1 FROM backup_runs WHERE status='RUNNING' LIMIT 1",
+      "count": 1,
+      "seconds": 0.00034
+    },
+    {
+      "statement": "DELETE FROM backup_runs WHERE status NOT IN ('RUNNING','FAILED') AND finished_at<?",
+      "count": 1,
+      "seconds": 0.00034
+    },
+    {
+      "statement": "SELECT id FROM records WHERE kind='account'",
+      "count": 1,
+      "seconds": 0.00033
+    },
+    {
+      "statement": "INSERT INTO event_runs VALUES (?,?,?,?,?,?,?,?)",
+      "count": 20,
+      "seconds": 0.00033
+    },
+    {
+      "statement": "UPDATE event_meta SET revision=?,code=?,token='',updated_at=? WHERE event_id=? AND token=?",
+      "count": 20,
+      "seconds": 0.00032
+    },
+    {
+      "statement": "INSERT OR REPLACE INTO dedup VALUES (?,?)",
+      "count": 20,
+      "seconds": 0.00025
+    },
+    {
+      "statement": "SAVEPOINT import_row",
+      "count": 100,
+      "seconds": 0.00025
+    },
+    {
+      "statement": "UPDATE event_runs SET status=?,code=?,finished_at=? WHERE id=?",
+      "count": 20,
+      "seconds": 0.00019
+    },
+    {
+      "statement": "UPDATE import_jobs SET status=?,file=?,options=?,summary=?,lease='',lease_until='',updated_at=? WHERE id=?",
+      "count": 1,
+      "seconds": 4e-05
+    },
+    {
+      "statement": "SELECT i.record_id FROM record_index i LEFT JOIN records r ON r.id=i.record_id WHERE r.id IS NULL LIMIT ?",
+      "count": 1,
+      "seconds": 2e-05
+    },
+    {
+      "statement": "UPDATE import_jobs SET status='RUNNING',lease=?,lease_until=? WHERE id=?",
+      "count": 1,
+      "seconds": 2e-05
+    },
+    {
+      "statement": "SELECT filename FROM backup_runs WHERE status IN ('FAILED','INTERRUPTED') AND filename!=''",
+      "count": 1,
+      "seconds": 1e-05
+    },
+    {
+      "statement": "SELECT id,filename FROM backup_runs WHERE status='FAILED' AND finished_at<?",
+      "count": 1,
+      "seconds": 1e-05
+    },
+    {
+      "statement": "SELECT value FROM settings WHERE key='backup_runtime'",
+      "count": 1,
+      "seconds": 1e-05
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+test_async_import_and_analytics_and_contract_require_session (tests.test_http.HttpSecurityTests.test_async_import_and_analytics_and_contract_require_session) ... ok
+test_auth_csrf_origin_and_dns_rebinding (tests.test_http.HttpSecurityTests.test_auth_csrf_origin_and_dns_rebinding) ... ok
+test_client_cannot_modify_generated_lead_or_read_secret (tests.test_http.HttpSecurityTests.test_client_cannot_modify_generated_lead_or_read_secret) ... ok
+test_export_protects_against_csv_formula_injection (tests.test_http.HttpSecurityTests.test_export_protects_against_csv_formula_injection) ... ok
+test_first_run_requires_launch_key (tests.test_http.HttpSecurityTests.test_first_run_requires_launch_key) ... ok
+test_logout_invalidates_session (tests.test_http.HttpSecurityTests.test_logout_invalidates_session) ... ok
+test_server_paging_single_read_and_streamed_csv_scope_and_zero (tests.test_http.HttpSecurityTests.test_server_paging_single_read_and_streamed_csv_scope_and_zero) ... ok
+test_static_assets_are_local_and_path_safe (tests.test_http.HttpSecurityTests.test_static_assets_are_local_and_path_safe) ... ok
+test_stream_logout_is_incomplete_not_a_successful_partial_download (tests.test_http.HttpSecurityTests.test_stream_logout_is_incomplete_not_a_successful_partial_download) ... ok
+test_audit_scope_and_restore_cannot_revive_old_contact_grant (tests.test_privacy.PrivacyTests.test_audit_scope_and_restore_cannot_revive_old_contact_grant) ... FAIL
+test_default_search_cannot_match_hidden_contacts_but_explicit_owner_export_can (tests.test_privacy.PrivacyTests.test_default_search_cannot_match_hidden_contacts_but_explicit_owner_export_can) ... ok
+test_disabled_member_can_be_reactivated_without_reviving_old_sessions (tests.test_privacy.PrivacyTests.test_disabled_member_can_be_reactivated_without_reviving_old_sessions) ... ok
+test_edit_preserves_hidden_values_and_contact_changes_require_explicit_mode (tests.test_privacy.PrivacyTests.test_edit_preserves_hidden_values_and_contact_changes_require_explicit_mode) ... ok
+test_knowledge_role_cannot_read_customer_and_audit_history_stays_redacted (tests.test_privacy.PrivacyTests.test_knowledge_role_cannot_read_customer_and_audit_history_stays_redacted) ... ok
+test_masked_draft_text_cannot_be_silently_approved_for_delivery (tests.test_privacy.PrivacyTests.test_masked_draft_text_cannot_be_silently_approved_for_delivery) ... ok
+test_member_creation_cannot_bypass_owner_reauthentication_with_a_new_owner (tests.test_privacy.PrivacyTests.test_member_creation_cannot_bypass_owner_reauthentication_with_a_new_owner) ... ok
+test_model_input_minimises_contacts_and_public_approved_hotline_is_retained (tests.test_privacy.PrivacyTests.test_model_input_minimises_contacts_and_public_approved_hotline_is_retained) ... ok
+test_normal_crud_paging_and_exports_do_not_contain_original_contact (tests.test_privacy.PrivacyTests.test_normal_crud_paging_and_exports_do_not_contain_original_contact) ... ok
+test_reveal_requires_grant_reauthentication_purpose_scope_and_live_permission (tests.test_privacy.PrivacyTests.test_reveal_requires_grant_reauthentication_purpose_scope_and_live_permission) ... ok
+test_sensitive_reauthentication_is_rate_limited_and_non_text_password_is_rejected (tests.test_privacy.PrivacyTests.test_sensitive_reauthentication_is_rate_limited_and_non_text_password_is_rejected) ... ok
+test_http_requires_session_csrf_password_current_version_and_contract (tests.test_events.EventTests.test_http_requires_session_csrf_password_current_version_and_contract) ... ok
+test_http_task_control_requires_owner_password_and_current_revision (tests.test_system_tasks.SystemTaskTests.test_http_task_control_requires_owner_password_and_current_revision) ... ok
+test_openapi_validates_and_covers_every_implemented_literal_route (tests.test_contract.ContractTests.test_openapi_validates_and_covers_every_implemented_literal_route) ... ok
+test_writable_record_shapes_reject_missing_required_and_nonfinite_amount (tests.test_contract.ContractTests.test_writable_record_shapes_reject_missing_required_and_nonfinite_amount) ... ok
+
+======================================================================
+FAIL: test_audit_scope_and_restore_cannot_revive_old_contact_grant (tests.test_privacy.PrivacyTests.test_audit_scope_and_restore_cannot_revive_old_contact_grant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\ai get client\tests\test_privacy.py", line 101, in test_audit_scope_and_restore_cannot_revive_old_contact_grant
+    status,logs=self.call('/api/audit',as_user='auditor');self.assertEqual(status,200)
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 403 != 200
+
+----------------------------------------------------------------------
+Ran 24 tests in 41.226s
+
+FAILED (failures=1)

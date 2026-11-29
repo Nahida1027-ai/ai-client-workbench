@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "valid lock accepted",
+    "requirements.txt mismatch rejected",
+    "requirements-bootstrap.txt mismatch rejected",
+    "requirements-lock-win64.txt mismatch rejected"
+  ]
+}

@@ -1,0 +1,3 @@
+{"total": 32, "unknown": 2, "affected_distributions": 0, "active_advisory_entries": 0, "passed": false}
+{"name": "annotated-types", "version": "0.8.0", "advisories": [], "error": "URLError", "http_status": null}
+{"name": "rfc3339-validator", "version": "0.1.4", "advisories": [], "error": "URLError", "http_status": null}
